@@ -1,10 +1,10 @@
 {
   "source": "psPatches",
-  "syncedAt": "2026-12-11T00:09:02.922Z",
+  "syncedAt": "2026-12-12T00:25:15.654Z",
   "entries": {
     "79": {
       "slug": "stubbs-the-zombie-in-rebel-without-a-pulse",
-      "fetchedAt": "2026-12-10T23:42:34.083Z",
+      "fetchedAt": "2026-12-12T00:04:24.330Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -34,7 +34,7 @@
     },
     "83": {
       "slug": "baldur-s-gate-dark-alliance",
-      "fetchedAt": "2026-12-10T23:42:37.080Z",
+      "fetchedAt": "2026-12-12T00:04:27.314Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -72,7 +72,7 @@
     },
     "148": {
       "slug": "star-wars-republic-commando",
-      "fetchedAt": "2026-12-10T23:42:40.113Z",
+      "fetchedAt": "2026-12-12T00:04:30.313Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -102,7 +102,7 @@
     },
     "152": {
       "slug": "star-wars-jedi-knight-ii-jedi-outcast",
-      "fetchedAt": "2026-12-10T23:42:43.077Z",
+      "fetchedAt": "2026-12-12T00:04:33.315Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -132,7 +132,7 @@
     },
     "153": {
       "slug": "star-wars-jedi-knight-jedi-academy",
-      "fetchedAt": "2026-12-10T23:42:46.084Z",
+      "fetchedAt": "2026-12-12T00:04:36.310Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -162,7 +162,7 @@
     },
     "154": {
       "slug": "star-wars-episode-i-racer",
-      "fetchedAt": "2026-12-10T23:42:49.070Z",
+      "fetchedAt": "2026-12-12T00:04:39.304Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -184,7 +184,7 @@
     },
     "320": {
       "slug": "s-t-a-l-k-e-r-shadow-of-chernobyl",
-      "fetchedAt": "2026-12-10T23:42:50.803Z",
+      "fetchedAt": "2026-12-12T00:04:40.862Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -270,7 +270,7 @@
     },
     "359": {
       "slug": "final-fantasy-xv",
-      "fetchedAt": "2026-12-10T23:42:52.525Z",
+      "fetchedAt": "2026-12-12T00:04:42.445Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -404,7 +404,7 @@
     },
     "386": {
       "slug": "final-fantasy-xiv-online--1",
-      "fetchedAt": "2026-12-10T23:42:54.279Z",
+      "fetchedAt": "2026-12-12T00:04:44.016Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -538,7 +538,7 @@
     },
     "434": {
       "slug": "red-dead-redemption",
-      "fetchedAt": "2026-12-10T23:42:57.138Z",
+      "fetchedAt": "2026-12-12T00:04:47.018Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -568,7 +568,7 @@
     },
     "545": {
       "slug": "call-of-duty-black-ops",
-      "fetchedAt": "2026-12-10T23:43:00.119Z",
+      "fetchedAt": "2026-12-12T00:04:50.011Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -638,7 +638,7 @@
     },
     "576": {
       "slug": "dc-universe-online",
-      "fetchedAt": "2026-12-10T23:43:03.140Z",
+      "fetchedAt": "2026-12-12T00:04:53.019Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -772,7 +772,7 @@
     },
     "880": {
       "slug": "resident-evil-2",
-      "fetchedAt": "2026-12-10T23:43:06.112Z",
+      "fetchedAt": "2026-12-12T00:04:55.994Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -802,7 +802,7 @@
     },
     "885": {
       "slug": "super-meat-boy",
-      "fetchedAt": "2026-12-10T23:43:07.704Z",
+      "fetchedAt": "2026-12-12T00:04:57.554Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -832,7 +832,7 @@
     },
     "1020": {
       "slug": "grand-theft-auto-v",
-      "fetchedAt": "2026-12-10T23:43:09.310Z",
+      "fetchedAt": "2026-12-12T00:04:59.125Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -966,7 +966,7 @@
     },
     "1081": {
       "slug": "the-elder-scrolls-online",
-      "fetchedAt": "2026-12-10T23:43:12.312Z",
+      "fetchedAt": "2026-12-12T00:05:02.116Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -1100,7 +1100,7 @@
     },
     "1122": {
       "slug": "call-of-duty-black-ops-ii",
-      "fetchedAt": "2026-12-10T23:43:15.304Z",
+      "fetchedAt": "2026-12-12T00:05:05.112Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -1178,12 +1178,12 @@
     },
     "1262": {
       "slug": "south-park-the-stick-of-truth",
-      "fetchedAt": "2026-12-10T23:43:15.497Z",
+      "fetchedAt": "2026-12-12T00:05:05.245Z",
       "data": null
     },
     "1331": {
       "slug": "limbo",
-      "fetchedAt": "2026-12-10T23:43:18.411Z",
+      "fetchedAt": "2026-12-12T00:05:08.193Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1205,7 +1205,7 @@
     },
     "1334": {
       "slug": "brothers-a-tale-of-two-sons",
-      "fetchedAt": "2026-12-10T23:43:21.433Z",
+      "fetchedAt": "2026-12-12T00:05:11.200Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1227,7 +1227,7 @@
     },
     "1337": {
       "slug": "torchlight-ii",
-      "fetchedAt": "2026-12-10T23:43:24.430Z",
+      "fetchedAt": "2026-12-12T00:05:14.177Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1297,7 +1297,7 @@
     },
     "1338": {
       "slug": "prison-architect",
-      "fetchedAt": "2026-12-10T23:43:27.422Z",
+      "fetchedAt": "2026-12-12T00:05:17.173Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1431,7 +1431,7 @@
     },
     "1384": {
       "slug": "hotline-miami",
-      "fetchedAt": "2026-12-10T23:43:29.019Z",
+      "fetchedAt": "2026-12-12T00:05:18.732Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -1453,7 +1453,7 @@
     },
     "1593": {
       "slug": "pillars-of-eternity",
-      "fetchedAt": "2026-12-10T23:43:30.630Z",
+      "fetchedAt": "2026-12-12T00:05:20.348Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1483,12 +1483,12 @@
     },
     "1871": {
       "slug": "the-walking-dead",
-      "fetchedAt": "2026-12-10T23:43:32.165Z",
+      "fetchedAt": "2026-12-12T00:05:21.802Z",
       "data": null
     },
     "1877": {
       "slug": "cyberpunk-2077",
-      "fetchedAt": "2026-12-10T23:43:33.752Z",
+      "fetchedAt": "2026-12-12T00:05:23.369Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -1622,7 +1622,7 @@
     },
     "1879": {
       "slug": "terraria",
-      "fetchedAt": "2026-12-10T23:43:35.368Z",
+      "fetchedAt": "2026-12-12T00:05:24.939Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1756,7 +1756,7 @@
     },
     "1905": {
       "slug": "fortnite",
-      "fetchedAt": "2026-12-10T23:43:36.975Z",
+      "fetchedAt": "2026-12-12T00:05:26.518Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -1890,7 +1890,7 @@
     },
     "1910": {
       "slug": "outlast",
-      "fetchedAt": "2026-12-10T23:43:38.599Z",
+      "fetchedAt": "2026-12-12T00:05:28.093Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -1920,19 +1920,35 @@
     },
     "1911": {
       "slug": "path-of-exile",
-      "fetchedAt": "2026-12-10T23:43:40.195Z",
+      "fetchedAt": "2026-12-12T00:05:29.672Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA21416",
         "url": "https://prosperopatches.com/PPSA21416",
-        "latestVersion": "01.103.000",
-        "latestDate": "2026-11-30",
+        "latestVersion": "01.105.000",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.105.000",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "63.7 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
+          {
+            "version": "01.104.000",
+            "date": "2026-12-11",
+            "isLatest": false,
+            "sizeLabel": "63.7 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.103.000",
             "date": "2026-11-30",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "63.7 GB",
             "requiredFirmware": "14.23.00.00",
             "changelogPreview": null
@@ -2032,29 +2048,13 @@
             "sizeLabel": "61.4 GB",
             "requiredFirmware": "13.60.00.07",
             "changelogPreview": null
-          },
-          {
-            "version": "01.088.000",
-            "date": "2026-08-17",
-            "isLatest": false,
-            "sizeLabel": "61.4 GB",
-            "requiredFirmware": "13.60.00.07",
-            "changelogPreview": null
-          },
-          {
-            "version": "01.087.000",
-            "date": "2026-08-13",
-            "isLatest": false,
-            "sizeLabel": "61.4 GB",
-            "requiredFirmware": "13.60.00.07",
-            "changelogPreview": null
           }
         ]
       }
     },
     "1942": {
       "slug": "the-witcher-3-wild-hunt",
-      "fetchedAt": "2026-12-10T23:43:43.188Z",
+      "fetchedAt": "2026-12-12T00:05:32.655Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -2116,7 +2116,7 @@
     },
     "1970": {
       "slug": "assassins-creed-iv-black-flag",
-      "fetchedAt": "2026-12-10T23:43:44.792Z",
+      "fetchedAt": "2026-12-12T00:05:34.251Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2138,17 +2138,17 @@
     },
     "1983": {
       "slug": "bastion",
-      "fetchedAt": "2026-12-10T23:43:46.300Z",
+      "fetchedAt": "2026-12-12T00:05:35.738Z",
       "data": null
     },
     "1990": {
       "slug": "vvvvvv",
-      "fetchedAt": "2026-12-10T23:43:47.820Z",
+      "fetchedAt": "2026-12-12T00:05:37.235Z",
       "data": null
     },
     "1991": {
       "slug": "fez",
-      "fetchedAt": "2026-12-10T23:43:50.784Z",
+      "fetchedAt": "2026-12-12T00:05:40.231Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2170,12 +2170,12 @@
     },
     "2049": {
       "slug": "slender-the-arrival",
-      "fetchedAt": "2026-12-10T23:43:50.934Z",
+      "fetchedAt": "2026-12-12T00:05:40.379Z",
       "data": null
     },
     "2050": {
       "slug": "lego-marvel-super-heroes",
-      "fetchedAt": "2026-12-10T23:43:53.793Z",
+      "fetchedAt": "2026-12-12T00:05:43.219Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2197,7 +2197,7 @@
     },
     "2114": {
       "slug": "tom-clancy-s-the-division",
-      "fetchedAt": "2026-12-10T23:43:56.794Z",
+      "fetchedAt": "2026-12-12T00:05:46.216Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2331,7 +2331,7 @@
     },
     "2117": {
       "slug": "dayz",
-      "fetchedAt": "2026-12-10T23:43:59.790Z",
+      "fetchedAt": "2026-12-12T00:05:49.217Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2465,7 +2465,7 @@
     },
     "2126": {
       "slug": "hotline-miami-2-wrong-number",
-      "fetchedAt": "2026-12-10T23:44:02.791Z",
+      "fetchedAt": "2026-12-12T00:05:52.214Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2487,7 +2487,7 @@
     },
     "2130": {
       "slug": "dust-an-elysian-tail",
-      "fetchedAt": "2026-12-10T23:44:05.818Z",
+      "fetchedAt": "2026-12-12T00:05:55.213Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2509,7 +2509,7 @@
     },
     "2165": {
       "slug": "war-thunder",
-      "fetchedAt": "2026-12-10T23:44:07.467Z",
+      "fetchedAt": "2026-12-12T00:05:56.807Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -2643,12 +2643,12 @@
     },
     "2291": {
       "slug": "thomas-was-alone",
-      "fetchedAt": "2026-12-10T23:44:07.594Z",
+      "fetchedAt": "2026-12-12T00:05:56.868Z",
       "data": null
     },
     "2638": {
       "slug": "the-incredible-adventures-of-van-helsing",
-      "fetchedAt": "2026-12-10T23:44:10.582Z",
+      "fetchedAt": "2026-12-12T00:05:59.864Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2670,7 +2670,7 @@
     },
     "2903": {
       "slug": "warframe",
-      "fetchedAt": "2026-12-10T23:44:12.207Z",
+      "fetchedAt": "2026-12-12T00:06:01.449Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -2804,7 +2804,7 @@
     },
     "2924": {
       "slug": "broken-sword-5-the-serpents-curse",
-      "fetchedAt": "2026-12-10T23:44:13.809Z",
+      "fetchedAt": "2026-12-12T00:06:03.018Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2826,7 +2826,7 @@
     },
     "2933": {
       "slug": "kingdom-hearts-iii",
-      "fetchedAt": "2026-12-10T23:44:16.806Z",
+      "fetchedAt": "2026-12-12T00:06:06.034Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2888,7 +2888,7 @@
     },
     "2939": {
       "slug": "the-vanishing-of-ethan-carter",
-      "fetchedAt": "2026-12-10T23:44:19.824Z",
+      "fetchedAt": "2026-12-12T00:06:09.004Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2910,12 +2910,12 @@
     },
     "2990": {
       "slug": "machinarium",
-      "fetchedAt": "2026-12-10T23:44:21.313Z",
+      "fetchedAt": "2026-12-12T00:06:10.510Z",
       "data": null
     },
     "3022": {
       "slug": "transistor",
-      "fetchedAt": "2026-12-10T23:44:24.326Z",
+      "fetchedAt": "2026-12-12T00:06:13.505Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -2937,7 +2937,7 @@
     },
     "3042": {
       "slug": "dying-light",
-      "fetchedAt": "2026-12-10T23:44:27.303Z",
+      "fetchedAt": "2026-12-12T00:06:16.529Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3071,7 +3071,7 @@
     },
     "3087": {
       "slug": "broken-age",
-      "fetchedAt": "2026-12-10T23:44:30.301Z",
+      "fetchedAt": "2026-12-12T00:06:19.506Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3093,7 +3093,7 @@
     },
     "3097": {
       "slug": "the-walking-dead-season-two",
-      "fetchedAt": "2026-12-10T23:44:33.318Z",
+      "fetchedAt": "2026-12-12T00:06:22.531Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3115,7 +3115,7 @@
     },
     "3173": {
       "slug": "risk-of-rain",
-      "fetchedAt": "2026-12-10T23:44:36.299Z",
+      "fetchedAt": "2026-12-12T00:06:25.506Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3137,7 +3137,7 @@
     },
     "3221": {
       "slug": "rogue-legacy",
-      "fetchedAt": "2026-12-10T23:44:39.300Z",
+      "fetchedAt": "2026-12-12T00:06:28.506Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3167,7 +3167,7 @@
     },
     "3225": {
       "slug": "no-man-s-sky",
-      "fetchedAt": "2026-12-10T23:44:40.912Z",
+      "fetchedAt": "2026-12-12T00:06:30.068Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -3301,7 +3301,7 @@
     },
     "3227": {
       "slug": "nuclear-throne",
-      "fetchedAt": "2026-12-10T23:44:42.511Z",
+      "fetchedAt": "2026-12-12T00:06:31.623Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3323,7 +3323,7 @@
     },
     "3239": {
       "slug": "space-engineers",
-      "fetchedAt": "2026-12-10T23:44:44.097Z",
+      "fetchedAt": "2026-12-12T00:06:33.196Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -3457,7 +3457,7 @@
     },
     "3241": {
       "slug": "cookie-clicker",
-      "fetchedAt": "2026-12-10T23:44:47.109Z",
+      "fetchedAt": "2026-12-12T00:06:36.196Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -3479,7 +3479,7 @@
     },
     "3772": {
       "slug": "wreckfest",
-      "fetchedAt": "2026-12-10T23:44:50.107Z",
+      "fetchedAt": "2026-12-12T00:06:39.179Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -3613,7 +3613,7 @@
     },
     "4754": {
       "slug": "alien-isolation",
-      "fetchedAt": "2026-12-10T23:44:51.708Z",
+      "fetchedAt": "2026-12-12T00:06:40.755Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3635,7 +3635,7 @@
     },
     "4788": {
       "slug": "octodad-dadliest-catch",
-      "fetchedAt": "2026-12-10T23:44:54.979Z",
+      "fetchedAt": "2026-12-12T00:06:43.751Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3657,7 +3657,7 @@
     },
     "4840": {
       "slug": "s-dot-t-a-dot-l-k-dot-e-r-dot-clear-sky",
-      "fetchedAt": "2026-12-10T23:44:56.599Z",
+      "fetchedAt": "2026-12-12T00:06:45.314Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -3743,7 +3743,7 @@
     },
     "4843": {
       "slug": "kingdom-come-deliverance",
-      "fetchedAt": "2026-12-10T23:44:59.580Z",
+      "fetchedAt": "2026-12-12T00:06:48.307Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -3765,7 +3765,7 @@
     },
     "4847": {
       "slug": "lords-of-the-fallen",
-      "fetchedAt": "2026-12-10T23:45:01.213Z",
+      "fetchedAt": "2026-12-12T00:06:49.881Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3795,22 +3795,22 @@
     },
     "4848": {
       "slug": "max-the-curse-of-brotherhood",
-      "fetchedAt": "2026-12-10T23:45:02.809Z",
+      "fetchedAt": "2026-12-12T00:06:51.367Z",
       "data": null
     },
     "5025": {
       "slug": "to-the-moon",
-      "fetchedAt": "2026-12-10T23:45:02.950Z",
+      "fetchedAt": "2026-12-12T00:06:51.429Z",
       "data": null
     },
     "5060": {
       "slug": "deponia",
-      "fetchedAt": "2026-12-10T23:45:04.207Z",
+      "fetchedAt": "2026-12-12T00:06:52.866Z",
       "data": null
     },
     "5062": {
       "slug": "chaos-on-deponia",
-      "fetchedAt": "2026-12-10T23:45:07.199Z",
+      "fetchedAt": "2026-12-12T00:06:55.862Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3832,7 +3832,7 @@
     },
     "5503": {
       "slug": "batman-arkham-knight",
-      "fetchedAt": "2026-12-10T23:45:10.194Z",
+      "fetchedAt": "2026-12-12T00:06:58.869Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3958,7 +3958,7 @@
     },
     "5508": {
       "slug": "the-banner-saga",
-      "fetchedAt": "2026-12-10T23:45:13.200Z",
+      "fetchedAt": "2026-12-12T00:07:01.877Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -3996,7 +3996,7 @@
     },
     "5541": {
       "slug": "sherlock-holmes-crimes-punishments",
-      "fetchedAt": "2026-12-10T23:45:14.716Z",
+      "fetchedAt": "2026-12-12T00:07:03.367Z",
       "data": null
     },
     "5574": {
@@ -4087,7 +4087,7 @@
     },
     "5606": {
       "slug": "assassins-creed-unity",
-      "fetchedAt": "2026-12-10T23:45:17.746Z",
+      "fetchedAt": "2026-12-12T00:07:06.362Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4117,7 +4117,7 @@
     },
     "5607": {
       "slug": "smite",
-      "fetchedAt": "2026-12-10T23:45:20.994Z",
+      "fetchedAt": "2026-12-12T00:07:09.371Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4251,12 +4251,12 @@
     },
     "5772": {
       "slug": "steamworld-dig",
-      "fetchedAt": "2026-12-10T23:45:22.199Z",
+      "fetchedAt": "2026-12-12T00:07:10.866Z",
       "data": null
     },
     "5973": {
       "slug": "broforce",
-      "fetchedAt": "2026-12-10T23:45:25.191Z",
+      "fetchedAt": "2026-12-12T00:07:13.862Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4334,7 +4334,7 @@
     },
     "6044": {
       "slug": "invisible-inc",
-      "fetchedAt": "2026-12-10T23:45:28.189Z",
+      "fetchedAt": "2026-12-12T00:07:16.865Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4356,24 +4356,32 @@
     },
     "6164": {
       "slug": "the-testament-of-sherlock-holmes",
-      "fetchedAt": "2026-12-10T23:45:29.714Z",
+      "fetchedAt": "2026-12-12T00:07:18.368Z",
       "data": null
     },
     "6292": {
       "slug": "black-desert",
-      "fetchedAt": "2026-12-10T23:45:31.314Z",
+      "fetchedAt": "2026-12-12T00:07:19.920Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA22500",
         "url": "https://prosperopatches.com/PPSA22500",
-        "latestVersion": "01.000.099",
-        "latestDate": "2026-12-10",
+        "latestVersion": "01.000.100",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.000.100",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "84.3 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.000.099",
             "date": "2026-12-10",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "84.3 GB",
             "requiredFirmware": "14.40.00.05",
             "changelogPreview": null
@@ -4455,7 +4463,7 @@
     },
     "6705": {
       "slug": "a-hat-in-time",
-      "fetchedAt": "2026-12-10T23:45:32.924Z",
+      "fetchedAt": "2026-12-12T00:07:21.479Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4493,7 +4501,7 @@
     },
     "6707": {
       "slug": "tales-from-the-borderlands",
-      "fetchedAt": "2026-12-10T23:45:35.936Z",
+      "fetchedAt": "2026-12-12T00:07:24.475Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4515,7 +4523,7 @@
     },
     "6801": {
       "slug": "far-cry-4",
-      "fetchedAt": "2026-12-10T23:45:38.925Z",
+      "fetchedAt": "2026-12-12T00:07:27.479Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4561,7 +4569,7 @@
     },
     "6804": {
       "slug": "one-piece-pirate-warriors-3",
-      "fetchedAt": "2026-12-10T23:45:41.934Z",
+      "fetchedAt": "2026-12-12T00:07:30.476Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4583,7 +4591,7 @@
     },
     "6866": {
       "slug": "puyo-puyo-tetris",
-      "fetchedAt": "2026-12-10T23:45:44.939Z",
+      "fetchedAt": "2026-12-12T00:07:33.476Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4605,12 +4613,12 @@
     },
     "7098": {
       "slug": "naruto-shippuden-ultimate-ninja-storm-2",
-      "fetchedAt": "2026-12-10T23:45:46.604Z",
+      "fetchedAt": "2026-12-12T00:07:34.979Z",
       "data": null
     },
     "7205": {
       "slug": "superhot",
-      "fetchedAt": "2026-12-10T23:45:49.569Z",
+      "fetchedAt": "2026-12-12T00:07:37.974Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4648,7 +4656,7 @@
     },
     "7291": {
       "slug": "hunt-showdown-1896",
-      "fetchedAt": "2026-12-10T23:45:51.173Z",
+      "fetchedAt": "2026-12-12T00:07:39.529Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -4686,7 +4694,7 @@
     },
     "7325": {
       "slug": "lara-croft-and-the-temple-of-osiris",
-      "fetchedAt": "2026-12-10T23:45:52.786Z",
+      "fetchedAt": "2026-12-12T00:07:41.085Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4708,12 +4716,12 @@
     },
     "7327": {
       "slug": "valiant-hearts-the-great-war",
-      "fetchedAt": "2026-12-10T23:45:54.287Z",
+      "fetchedAt": "2026-12-12T00:07:42.593Z",
       "data": null
     },
     "7329": {
       "slug": "dead-island-2",
-      "fetchedAt": "2026-12-10T23:45:55.884Z",
+      "fetchedAt": "2026-12-12T00:07:44.154Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -4775,7 +4783,7 @@
     },
     "7334": {
       "slug": "bloodborne",
-      "fetchedAt": "2026-12-10T23:45:57.492Z",
+      "fetchedAt": "2026-12-12T00:07:45.713Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4853,7 +4861,7 @@
     },
     "7342": {
       "slug": "inside",
-      "fetchedAt": "2026-12-10T23:46:00.506Z",
+      "fetchedAt": "2026-12-12T00:07:48.711Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4875,7 +4883,7 @@
     },
     "7352": {
       "slug": "abzu",
-      "fetchedAt": "2026-12-10T23:46:03.494Z",
+      "fetchedAt": "2026-12-12T00:07:51.707Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4897,7 +4905,7 @@
     },
     "7386": {
       "slug": "the-talos-principle",
-      "fetchedAt": "2026-12-10T23:46:06.494Z",
+      "fetchedAt": "2026-12-12T00:07:54.711Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -4919,12 +4927,12 @@
     },
     "7578": {
       "slug": "i-have-no-mouth-and-i-must-scream",
-      "fetchedAt": "2026-12-10T23:46:06.596Z",
+      "fetchedAt": "2026-12-12T00:07:54.815Z",
       "data": null
     },
     "7603": {
       "slug": "hellblade-senuas-sacrifice",
-      "fetchedAt": "2026-12-10T23:46:09.590Z",
+      "fetchedAt": "2026-12-12T00:07:57.790Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -4954,7 +4962,7 @@
     },
     "7605": {
       "slug": "s-dot-t-a-dot-l-k-dot-e-r-dot-call-of-pripyat",
-      "fetchedAt": "2026-12-10T23:46:12.581Z",
+      "fetchedAt": "2026-12-12T00:08:00.768Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -5040,12 +5048,12 @@
     },
     "7621": {
       "slug": "rime",
-      "fetchedAt": "2026-12-10T23:46:12.711Z",
+      "fetchedAt": "2026-12-12T00:08:00.900Z",
       "data": null
     },
     "7709": {
       "slug": "salt-and-sanctuary",
-      "fetchedAt": "2026-12-10T23:46:15.678Z",
+      "fetchedAt": "2026-12-12T00:08:03.822Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5067,7 +5075,7 @@
     },
     "7725": {
       "slug": "resident-evil-revelations-2",
-      "fetchedAt": "2026-12-10T23:46:18.687Z",
+      "fetchedAt": "2026-12-12T00:08:06.840Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5105,7 +5113,7 @@
     },
     "7767": {
       "slug": "mini-metro",
-      "fetchedAt": "2026-12-10T23:46:21.688Z",
+      "fetchedAt": "2026-12-12T00:08:09.826Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5127,7 +5135,7 @@
     },
     "7878": {
       "slug": "unturned--1",
-      "fetchedAt": "2026-12-10T23:46:24.689Z",
+      "fetchedAt": "2026-12-12T00:08:12.829Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5245,7 +5253,7 @@
     },
     "7886": {
       "slug": "crypt-of-the-necrodancer",
-      "fetchedAt": "2026-12-10T23:46:27.675Z",
+      "fetchedAt": "2026-12-12T00:08:15.846Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5315,7 +5323,7 @@
     },
     "7965": {
       "slug": "kholat",
-      "fetchedAt": "2026-12-10T23:46:30.682Z",
+      "fetchedAt": "2026-12-12T00:08:18.822Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5337,7 +5345,7 @@
     },
     "8173": {
       "slug": "overwatch",
-      "fetchedAt": "2026-12-10T23:46:32.262Z",
+      "fetchedAt": "2026-12-12T00:08:20.386Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -5471,12 +5479,12 @@
     },
     "8255": {
       "slug": "trine-3-the-artifacts-of-power",
-      "fetchedAt": "2026-12-10T23:46:32.382Z",
+      "fetchedAt": "2026-12-12T00:08:20.441Z",
       "data": null
     },
     "8263": {
       "slug": "assassins-creed-syndicate",
-      "fetchedAt": "2026-12-10T23:46:35.355Z",
+      "fetchedAt": "2026-12-12T00:08:23.441Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5570,7 +5578,7 @@
     },
     "8288": {
       "slug": "the-banner-saga-2",
-      "fetchedAt": "2026-12-10T23:46:38.374Z",
+      "fetchedAt": "2026-12-12T00:08:26.493Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5600,7 +5608,7 @@
     },
     "8347": {
       "slug": "the-long-dark",
-      "fetchedAt": "2026-12-10T23:46:39.978Z",
+      "fetchedAt": "2026-12-12T00:08:28.082Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -5662,7 +5670,7 @@
     },
     "8366": {
       "slug": "sniper-elite-iii",
-      "fetchedAt": "2026-12-10T23:46:41.570Z",
+      "fetchedAt": "2026-12-12T00:08:29.652Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5684,12 +5692,12 @@
     },
     "8430": {
       "slug": "shantae-and-the-pirates-curse",
-      "fetchedAt": "2026-12-10T23:46:41.678Z",
+      "fetchedAt": "2026-12-12T00:08:29.719Z",
       "data": null
     },
     "8652": {
       "slug": "axiom-verge",
-      "fetchedAt": "2026-12-10T23:46:44.586Z",
+      "fetchedAt": "2026-12-12T00:08:32.649Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5711,7 +5719,7 @@
     },
     "8729": {
       "slug": "vampyr",
-      "fetchedAt": "2026-12-10T23:46:47.618Z",
+      "fetchedAt": "2026-12-12T00:08:35.639Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5765,7 +5773,7 @@
     },
     "8751": {
       "slug": "stranded-deep",
-      "fetchedAt": "2026-12-10T23:46:50.581Z",
+      "fetchedAt": "2026-12-12T00:08:38.642Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5899,12 +5907,12 @@
     },
     "8794": {
       "slug": "a-bird-story",
-      "fetchedAt": "2026-12-10T23:46:50.736Z",
+      "fetchedAt": "2026-12-12T00:08:38.764Z",
       "data": null
     },
     "8965": {
       "slug": "darkest-dungeon",
-      "fetchedAt": "2026-12-10T23:46:53.571Z",
+      "fetchedAt": "2026-12-12T00:08:41.641Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -5982,7 +5990,7 @@
     },
     "9047": {
       "slug": "besiege",
-      "fetchedAt": "2026-12-10T23:46:55.170Z",
+      "fetchedAt": "2026-12-12T00:08:43.195Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -6004,7 +6012,7 @@
     },
     "9061": {
       "slug": "cuphead",
-      "fetchedAt": "2026-12-10T23:46:56.772Z",
+      "fetchedAt": "2026-12-12T00:08:44.762Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6050,17 +6058,17 @@
     },
     "9136": {
       "slug": "gorogoa",
-      "fetchedAt": "2026-12-10T23:46:58.279Z",
+      "fetchedAt": "2026-12-12T00:08:46.255Z",
       "data": null
     },
     "9174": {
       "slug": "little-nightmares",
-      "fetchedAt": "2026-12-10T23:46:58.391Z",
+      "fetchedAt": "2026-12-12T00:08:46.311Z",
       "data": null
     },
     "9176": {
       "slug": "call-of-cthulhu",
-      "fetchedAt": "2026-12-10T23:47:01.291Z",
+      "fetchedAt": "2026-12-12T00:08:49.249Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6114,7 +6122,7 @@
     },
     "9254": {
       "slug": "subnautica",
-      "fetchedAt": "2026-12-10T23:47:02.909Z",
+      "fetchedAt": "2026-12-12T00:08:50.821Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -6168,7 +6176,7 @@
     },
     "9527": {
       "slug": "speedrunners",
-      "fetchedAt": "2026-12-10T23:47:04.519Z",
+      "fetchedAt": "2026-12-12T00:08:52.379Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6190,7 +6198,7 @@
     },
     "9608": {
       "slug": "mount-and-blade-ii-bannerlord",
-      "fetchedAt": "2026-12-10T23:47:06.138Z",
+      "fetchedAt": "2026-12-12T00:08:53.933Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -6324,7 +6332,7 @@
     },
     "9630": {
       "slug": "fallout-4",
-      "fetchedAt": "2026-12-10T23:47:09.130Z",
+      "fetchedAt": "2026-12-12T00:08:56.934Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -6410,7 +6418,7 @@
     },
     "9643": {
       "slug": "return-of-the-obra-dinn",
-      "fetchedAt": "2026-12-10T23:47:10.735Z",
+      "fetchedAt": "2026-12-12T00:08:58.503Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6432,7 +6440,7 @@
     },
     "9683": {
       "slug": "dungeon-of-the-endless",
-      "fetchedAt": "2026-12-10T23:47:13.742Z",
+      "fetchedAt": "2026-12-12T00:09:01.521Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6478,7 +6486,7 @@
     },
     "9727": {
       "slug": "soma",
-      "fetchedAt": "2026-12-10T23:47:16.730Z",
+      "fetchedAt": "2026-12-12T00:09:04.520Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6500,7 +6508,7 @@
     },
     "9728": {
       "slug": "trove",
-      "fetchedAt": "2026-12-10T23:47:19.765Z",
+      "fetchedAt": "2026-12-12T00:09:07.509Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6634,7 +6642,7 @@
     },
     "9730": {
       "slug": "firewatch",
-      "fetchedAt": "2026-12-10T23:47:22.752Z",
+      "fetchedAt": "2026-12-12T00:09:10.489Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6680,7 +6688,7 @@
     },
     "9732": {
       "slug": "the-flame-in-the-flood",
-      "fetchedAt": "2026-12-10T23:47:25.735Z",
+      "fetchedAt": "2026-12-12T00:09:13.511Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6702,7 +6710,7 @@
     },
     "9918": {
       "slug": "lego-jurassic-world",
-      "fetchedAt": "2026-12-10T23:47:28.755Z",
+      "fetchedAt": "2026-12-12T00:09:16.502Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6732,7 +6740,7 @@
     },
     "10031": {
       "slug": "yooka-laylee",
-      "fetchedAt": "2026-12-10T23:47:31.721Z",
+      "fetchedAt": "2026-12-12T00:09:19.499Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6770,7 +6778,7 @@
     },
     "10032": {
       "slug": "ancestors-the-humankind-odyssey",
-      "fetchedAt": "2026-12-10T23:47:34.748Z",
+      "fetchedAt": "2026-12-12T00:09:22.493Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6792,7 +6800,7 @@
     },
     "10148": {
       "slug": "night-in-the-woods",
-      "fetchedAt": "2026-12-10T23:47:36.362Z",
+      "fetchedAt": "2026-12-12T00:09:24.056Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -6814,7 +6822,7 @@
     },
     "10232": {
       "slug": "thimbleweed-park",
-      "fetchedAt": "2026-12-10T23:47:37.970Z",
+      "fetchedAt": "2026-12-12T00:09:25.617Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -6836,19 +6844,27 @@
     },
     "10233": {
       "slug": "brawlhalla",
-      "fetchedAt": "2026-12-10T23:47:40.970Z",
+      "fetchedAt": "2026-12-12T00:09:28.630Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
         "titleId": "CUSA04195",
         "url": "https://orbispatches.com/CUSA04195",
-        "latestVersion": "12.62",
+        "latestVersion": "12.63",
         "latestDate": "2026-12-09",
         "patches": [
           {
-            "version": "12.62",
+            "version": "12.63",
             "date": "2026-12-09",
             "isLatest": true,
+            "sizeLabel": "2GB",
+            "requiredFirmware": "14.04",
+            "changelogPreview": "Updated to latest hotfix patch 11.02"
+          },
+          {
+            "version": "12.62",
+            "date": "2026-12-09",
+            "isLatest": false,
             "sizeLabel": "2GB",
             "requiredFirmware": "14.02",
             "changelogPreview": "Updated to latest hotfix patch 11.02"
@@ -6956,21 +6972,13 @@
             "sizeLabel": "1.8GB",
             "requiredFirmware": "13.50",
             "changelogPreview": "Updated to latest hotfix patch 10.05"
-          },
-          {
-            "version": "12.31",
-            "date": "2026-04-09",
-            "isLatest": false,
-            "sizeLabel": "1.8GB",
-            "requiredFirmware": "13.50",
-            "changelogPreview": "Updated to latest hotfix patch 10.05"
           }
         ]
       }
     },
     "10239": {
       "slug": "ark-survival-evolved",
-      "fetchedAt": "2026-12-10T23:47:43.964Z",
+      "fetchedAt": "2026-12-12T00:09:31.616Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7104,7 +7112,7 @@
     },
     "10760": {
       "slug": "bloodstained-ritual-of-the-night",
-      "fetchedAt": "2026-12-10T23:47:46.969Z",
+      "fetchedAt": "2026-12-12T00:09:34.617Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7238,7 +7246,7 @@
     },
     "10910": {
       "slug": "lego-worlds",
-      "fetchedAt": "2026-12-10T23:47:49.957Z",
+      "fetchedAt": "2026-12-12T00:09:37.617Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7300,7 +7308,7 @@
     },
     "10919": {
       "slug": "xcom-2",
-      "fetchedAt": "2026-12-10T23:47:52.971Z",
+      "fetchedAt": "2026-12-12T00:09:40.613Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7322,12 +7330,12 @@
     },
     "10960": {
       "slug": "thumper",
-      "fetchedAt": "2026-12-10T23:47:53.088Z",
+      "fetchedAt": "2026-12-12T00:09:40.789Z",
       "data": null
     },
     "11118": {
       "slug": "dishonored-2",
-      "fetchedAt": "2026-12-10T23:47:56.030Z",
+      "fetchedAt": "2026-12-12T00:09:43.626Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7397,7 +7405,7 @@
     },
     "11119": {
       "slug": "fallout-shelter",
-      "fetchedAt": "2026-12-10T23:47:58.967Z",
+      "fetchedAt": "2026-12-12T00:09:46.621Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7419,7 +7427,7 @@
     },
     "11133": {
       "slug": "dark-souls-iii",
-      "fetchedAt": "2026-12-10T23:48:02.012Z",
+      "fetchedAt": "2026-12-12T00:09:49.609Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7521,7 +7529,7 @@
     },
     "11137": {
       "slug": "sea-of-thieves",
-      "fetchedAt": "2026-12-10T23:48:03.627Z",
+      "fetchedAt": "2026-12-12T00:09:51.187Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -7639,7 +7647,7 @@
     },
     "11156": {
       "slug": "horizon-zero-dawn",
-      "fetchedAt": "2026-12-10T23:48:06.653Z",
+      "fetchedAt": "2026-12-12T00:09:54.179Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -7669,7 +7677,7 @@
     },
     "11161": {
       "slug": "south-park-the-fractured-but-whole",
-      "fetchedAt": "2026-12-10T23:48:08.256Z",
+      "fetchedAt": "2026-12-12T00:09:55.738Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -7723,19 +7731,27 @@
     },
     "11162": {
       "slug": "for-honor",
-      "fetchedAt": "2026-12-10T23:48:11.246Z",
+      "fetchedAt": "2026-12-12T00:09:58.754Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
         "titleId": "CUSA05218",
         "url": "https://orbispatches.com/CUSA05218",
-        "latestVersion": "02.71",
-        "latestDate": "2026-09-25",
+        "latestVersion": "02.72",
+        "latestDate": "2026-11-03",
         "patches": [
+          {
+            "version": "02.72",
+            "date": "2026-11-03",
+            "isLatest": true,
+            "sizeLabel": "60.3GB",
+            "requiredFirmware": "14.02",
+            "changelogPreview": "-\tPlease visit https://forhonor.ubisoft.com/ for information on all our updates!"
+          },
           {
             "version": "02.71",
             "date": "2026-09-25",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "62.4GB",
             "requiredFirmware": "14.00",
             "changelogPreview": "-\tPlease visit https://forhonor.ubisoft.com/ for information on all our updates!"
@@ -7843,21 +7859,13 @@
             "sizeLabel": "56.3GB",
             "requiredFirmware": "12.02",
             "changelogPreview": "-\tPlease visit https://forhonor.ubisoft.com/ for information on all our updates!"
-          },
-          {
-            "version": "02.57",
-            "date": "2024-12-18",
-            "isLatest": false,
-            "sizeLabel": "55.9GB",
-            "requiredFirmware": "12.00",
-            "changelogPreview": "-\tPlease visit https://forhonor.ubisoft.com/ for information on all our updates!"
           }
         ]
       }
     },
     "11169": {
       "slug": "final-fantasy-vii-remake",
-      "fetchedAt": "2026-12-10T23:48:12.846Z",
+      "fetchedAt": "2026-12-12T00:10:00.326Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -7919,7 +7927,7 @@
     },
     "11171": {
       "slug": "tom-clancys-ghost-recon-wildlands",
-      "fetchedAt": "2026-12-10T23:48:14.472Z",
+      "fetchedAt": "2026-12-12T00:10:01.940Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8053,7 +8061,7 @@
     },
     "11177": {
       "slug": "gang-beasts",
-      "fetchedAt": "2026-12-10T23:48:17.468Z",
+      "fetchedAt": "2026-12-12T00:10:04.887Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8187,7 +8195,7 @@
     },
     "11182": {
       "slug": "enter-the-gungeon",
-      "fetchedAt": "2026-12-10T23:48:20.439Z",
+      "fetchedAt": "2026-12-12T00:10:07.919Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8273,7 +8281,7 @@
     },
     "11198": {
       "slug": "rocket-league",
-      "fetchedAt": "2026-12-10T23:48:23.461Z",
+      "fetchedAt": "2026-12-12T00:10:10.893Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8407,7 +8415,7 @@
     },
     "11208": {
       "slug": "nier-automata",
-      "fetchedAt": "2026-12-10T23:48:26.435Z",
+      "fetchedAt": "2026-12-12T00:10:13.913Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8453,7 +8461,7 @@
     },
     "11233": {
       "slug": "what-remains-of-edith-finch",
-      "fetchedAt": "2026-12-10T23:48:28.064Z",
+      "fetchedAt": "2026-12-12T00:10:15.485Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -8475,7 +8483,7 @@
     },
     "11247": {
       "slug": "duck-game",
-      "fetchedAt": "2026-12-10T23:48:29.664Z",
+      "fetchedAt": "2026-12-12T00:10:17.050Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8505,7 +8513,7 @@
     },
     "11423": {
       "slug": "this-is-the-police",
-      "fetchedAt": "2026-12-10T23:48:32.667Z",
+      "fetchedAt": "2026-12-12T00:10:20.061Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8535,7 +8543,7 @@
     },
     "11544": {
       "slug": "paladins",
-      "fetchedAt": "2026-12-10T23:48:35.657Z",
+      "fetchedAt": "2026-12-12T00:10:23.054Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8669,17 +8677,17 @@
     },
     "11560": {
       "slug": "aer-memories-of-old",
-      "fetchedAt": "2026-12-10T23:48:37.174Z",
+      "fetchedAt": "2026-12-12T00:10:24.547Z",
       "data": null
     },
     "11563": {
       "slug": "sherlock-holmes-the-devils-daughter",
-      "fetchedAt": "2026-12-10T23:48:38.672Z",
+      "fetchedAt": "2026-12-12T00:10:26.058Z",
       "data": null
     },
     "11737": {
       "slug": "outer-wilds",
-      "fetchedAt": "2026-12-10T23:48:40.277Z",
+      "fetchedAt": "2026-12-12T00:10:27.621Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -8717,17 +8725,17 @@
     },
     "11821": {
       "slug": "fran-bow",
-      "fetchedAt": "2026-12-10T23:48:40.370Z",
+      "fetchedAt": "2026-12-12T00:10:27.692Z",
       "data": null
     },
     "12070": {
       "slug": "party-hard",
-      "fetchedAt": "2026-12-10T23:48:41.867Z",
+      "fetchedAt": "2026-12-12T00:10:29.185Z",
       "data": null
     },
     "12511": {
       "slug": "battle-chasers-nightwar",
-      "fetchedAt": "2026-12-10T23:48:44.882Z",
+      "fetchedAt": "2026-12-12T00:10:32.191Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8765,7 +8773,7 @@
     },
     "12517": {
       "slug": "undertale",
-      "fetchedAt": "2026-12-10T23:48:47.892Z",
+      "fetchedAt": "2026-12-12T00:10:35.184Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8787,7 +8795,7 @@
     },
     "12520": {
       "slug": "lovers-in-a-dangerous-spacetime",
-      "fetchedAt": "2026-12-10T23:48:50.876Z",
+      "fetchedAt": "2026-12-12T00:10:38.186Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8809,7 +8817,7 @@
     },
     "12579": {
       "slug": "danganronpa-v3-killing-harmony--1",
-      "fetchedAt": "2026-12-10T23:48:53.870Z",
+      "fetchedAt": "2026-12-12T00:10:41.178Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8839,7 +8847,7 @@
     },
     "12597": {
       "slug": "owlboy",
-      "fetchedAt": "2026-12-10T23:48:56.876Z",
+      "fetchedAt": "2026-12-12T00:10:44.180Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8861,7 +8869,7 @@
     },
     "13163": {
       "slug": "syberia-3",
-      "fetchedAt": "2026-12-10T23:48:59.873Z",
+      "fetchedAt": "2026-12-12T00:10:47.200Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8883,7 +8891,7 @@
     },
     "13182": {
       "slug": "far-cry-primal",
-      "fetchedAt": "2026-12-10T23:49:02.872Z",
+      "fetchedAt": "2026-12-12T00:10:50.184Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -8921,7 +8929,7 @@
     },
     "13205": {
       "slug": "astroneer",
-      "fetchedAt": "2026-12-10T23:49:04.483Z",
+      "fetchedAt": "2026-12-12T00:10:51.752Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -9023,7 +9031,7 @@
     },
     "13226": {
       "slug": "keep-talking-and-nobody-explodes",
-      "fetchedAt": "2026-12-10T23:49:06.091Z",
+      "fetchedAt": "2026-12-12T00:10:53.371Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9069,7 +9077,7 @@
     },
     "13677": {
       "slug": "downwell",
-      "fetchedAt": "2026-12-10T23:49:09.226Z",
+      "fetchedAt": "2026-12-12T00:10:56.308Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9091,7 +9099,7 @@
     },
     "14390": {
       "slug": "outlast-ii",
-      "fetchedAt": "2026-12-10T23:49:12.089Z",
+      "fetchedAt": "2026-12-12T00:10:59.320Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9129,7 +9137,7 @@
     },
     "14394": {
       "slug": "battle-brothers",
-      "fetchedAt": "2026-12-10T23:49:15.088Z",
+      "fetchedAt": "2026-12-12T00:11:02.317Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9199,7 +9207,7 @@
     },
     "14404": {
       "slug": "kona",
-      "fetchedAt": "2026-12-10T23:49:16.672Z",
+      "fetchedAt": "2026-12-12T00:11:03.883Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -9221,7 +9229,7 @@
     },
     "14587": {
       "slug": "oxenfree",
-      "fetchedAt": "2026-12-10T23:49:18.285Z",
+      "fetchedAt": "2026-12-12T00:11:05.447Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9267,7 +9275,7 @@
     },
     "14593": {
       "slug": "hollow-knight",
-      "fetchedAt": "2026-12-10T23:49:19.876Z",
+      "fetchedAt": "2026-12-12T00:11:07.016Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -9305,7 +9313,7 @@
     },
     "14741": {
       "slug": "psychonauts-2",
-      "fetchedAt": "2026-12-10T23:49:21.472Z",
+      "fetchedAt": "2026-12-12T00:11:08.578Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9391,7 +9399,7 @@
     },
     "14748": {
       "slug": "ni-no-kuni-ii-revenant-kingdom--1",
-      "fetchedAt": "2026-12-10T23:49:24.484Z",
+      "fetchedAt": "2026-12-12T00:11:11.578Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9445,7 +9453,7 @@
     },
     "14758": {
       "slug": "ace-combat-7-skies-unknown",
-      "fetchedAt": "2026-12-10T23:49:27.471Z",
+      "fetchedAt": "2026-12-12T00:11:14.579Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9571,7 +9579,7 @@
     },
     "14761": {
       "slug": "rain-world",
-      "fetchedAt": "2026-12-10T23:49:29.093Z",
+      "fetchedAt": "2026-12-12T00:11:16.146Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -9665,7 +9673,7 @@
     },
     "15167": {
       "slug": "steamworld-heist",
-      "fetchedAt": "2026-12-10T23:49:30.697Z",
+      "fetchedAt": "2026-12-12T00:11:17.703Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9687,12 +9695,12 @@
     },
     "15465": {
       "slug": "va-11-hall-a-cyberpunk-bartender-action",
-      "fetchedAt": "2026-12-10T23:49:32.187Z",
+      "fetchedAt": "2026-12-12T00:11:19.225Z",
       "data": null
     },
     "15563": {
       "slug": "clicker-heroes",
-      "fetchedAt": "2026-12-10T23:49:35.187Z",
+      "fetchedAt": "2026-12-12T00:11:22.210Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9714,12 +9722,12 @@
     },
     "15931": {
       "slug": "punch-club",
-      "fetchedAt": "2026-12-10T23:49:36.687Z",
+      "fetchedAt": "2026-12-12T00:11:23.731Z",
       "data": null
     },
     "16136": {
       "slug": "the-final-station",
-      "fetchedAt": "2026-12-10T23:49:39.690Z",
+      "fetchedAt": "2026-12-12T00:11:26.748Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -9741,7 +9749,7 @@
     },
     "16612": {
       "slug": "twelve-minutes",
-      "fetchedAt": "2026-12-10T23:49:41.303Z",
+      "fetchedAt": "2026-12-12T00:11:28.310Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -9771,7 +9779,7 @@
     },
     "16992": {
       "slug": "human-fall-flat",
-      "fetchedAt": "2026-12-10T23:49:44.276Z",
+      "fetchedAt": "2026-12-12T00:11:31.300Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -9897,7 +9905,7 @@
     },
     "17000": {
       "slug": "stardew-valley",
-      "fetchedAt": "2026-12-10T23:49:45.881Z",
+      "fetchedAt": "2026-12-12T00:11:32.861Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10031,12 +10039,12 @@
     },
     "17001": {
       "slug": "ashen--1",
-      "fetchedAt": "2026-12-10T23:49:47.385Z",
+      "fetchedAt": "2026-12-12T00:11:34.371Z",
       "data": null
     },
     "17026": {
       "slug": "furi",
-      "fetchedAt": "2026-12-10T23:49:48.973Z",
+      "fetchedAt": "2026-12-12T00:11:35.924Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -10058,29 +10066,37 @@
     },
     "17032": {
       "slug": "darkwood",
-      "fetchedAt": "2026-12-10T23:49:50.485Z",
+      "fetchedAt": "2026-12-12T00:11:37.442Z",
       "data": null
     },
     "17131": {
       "slug": "beamng-dot-drive",
-      "fetchedAt": "2026-12-10T23:49:51.974Z",
+      "fetchedAt": "2026-12-12T00:11:38.944Z",
       "data": null
     },
     "17269": {
       "slug": "roblox",
-      "fetchedAt": "2026-12-10T23:49:54.977Z",
+      "fetchedAt": "2026-12-12T00:11:41.910Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA10990",
         "url": "https://prosperopatches.com/PPSA10990",
-        "latestVersion": "01.000.035",
-        "latestDate": "2026-12-03",
+        "latestVersion": "01.000.036",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.000.036",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "305.8 MB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.000.035",
             "date": "2026-12-03",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "302.1 MB",
             "requiredFirmware": "14.23.00.00",
             "changelogPreview": null
@@ -10188,21 +10204,13 @@
             "sizeLabel": "297.4 MB",
             "requiredFirmware": "13.60.00.07",
             "changelogPreview": null
-          },
-          {
-            "version": "01.000.021",
-            "date": "2026-08-28",
-            "isLatest": false,
-            "sizeLabel": "294.1 MB",
-            "requiredFirmware": "13.60.00.07",
-            "changelogPreview": null
           }
         ]
       }
     },
     "18020": {
       "slug": "visage",
-      "fetchedAt": "2026-12-10T23:49:57.966Z",
+      "fetchedAt": "2026-12-12T00:11:44.915Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -10232,7 +10240,7 @@
     },
     "18158": {
       "slug": "ultimate-chicken-horse",
-      "fetchedAt": "2026-12-10T23:49:59.557Z",
+      "fetchedAt": "2026-12-12T00:11:46.486Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10366,7 +10374,7 @@
     },
     "18167": {
       "slug": "hello-neighbor",
-      "fetchedAt": "2026-12-10T23:50:01.144Z",
+      "fetchedAt": "2026-12-12T00:11:48.028Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -10388,7 +10396,7 @@
     },
     "18182": {
       "slug": "momodora-reverie-under-the-moonlight",
-      "fetchedAt": "2026-12-10T23:50:02.831Z",
+      "fetchedAt": "2026-12-12T00:11:49.584Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10442,7 +10450,7 @@
     },
     "18225": {
       "slug": "the-sinking-city",
-      "fetchedAt": "2026-12-10T23:50:05.786Z",
+      "fetchedAt": "2026-12-12T00:11:52.591Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10480,12 +10488,12 @@
     },
     "18311": {
       "slug": "the-turing-test",
-      "fetchedAt": "2026-12-10T23:50:07.268Z",
+      "fetchedAt": "2026-12-12T00:11:54.091Z",
       "data": null
     },
     "18366": {
       "slug": "sniper-elite-4",
-      "fetchedAt": "2026-12-10T23:50:10.268Z",
+      "fetchedAt": "2026-12-12T00:11:57.134Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10587,7 +10595,7 @@
     },
     "18433": {
       "slug": "overcooked",
-      "fetchedAt": "2026-12-10T23:50:13.262Z",
+      "fetchedAt": "2026-12-12T00:12:00.097Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10609,7 +10617,7 @@
     },
     "18484": {
       "slug": "clustertruck",
-      "fetchedAt": "2026-12-10T23:50:16.263Z",
+      "fetchedAt": "2026-12-12T00:12:03.098Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10631,7 +10639,7 @@
     },
     "18853": {
       "slug": "aragami",
-      "fetchedAt": "2026-12-10T23:50:19.254Z",
+      "fetchedAt": "2026-12-12T00:12:06.089Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10669,7 +10677,7 @@
     },
     "18857": {
       "slug": "ruiner",
-      "fetchedAt": "2026-12-10T23:50:22.239Z",
+      "fetchedAt": "2026-12-12T00:12:09.090Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10691,7 +10699,7 @@
     },
     "18861": {
       "slug": "i-am-setsuna",
-      "fetchedAt": "2026-12-10T23:50:25.380Z",
+      "fetchedAt": "2026-12-12T00:12:12.101Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10713,7 +10721,7 @@
     },
     "18866": {
       "slug": "dead-by-daylight",
-      "fetchedAt": "2026-12-10T23:50:26.996Z",
+      "fetchedAt": "2026-12-12T00:12:13.673Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -10847,7 +10855,7 @@
     },
     "18918": {
       "slug": "northgard",
-      "fetchedAt": "2026-12-10T23:50:28.578Z",
+      "fetchedAt": "2026-12-12T00:12:15.235Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10909,7 +10917,7 @@
     },
     "18927": {
       "slug": "hue",
-      "fetchedAt": "2026-12-10T23:50:31.596Z",
+      "fetchedAt": "2026-12-12T00:12:18.243Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10931,7 +10939,7 @@
     },
     "19000": {
       "slug": "the-walking-dead-a-new-frontier",
-      "fetchedAt": "2026-12-10T23:50:34.604Z",
+      "fetchedAt": "2026-12-12T00:12:21.244Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10961,7 +10969,7 @@
     },
     "19082": {
       "slug": "the-jackbox-party-pack-3",
-      "fetchedAt": "2026-12-10T23:50:37.581Z",
+      "fetchedAt": "2026-12-12T00:12:24.236Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -10983,7 +10991,7 @@
     },
     "19085": {
       "slug": "shadow-tactics-blades-of-the-shogun",
-      "fetchedAt": "2026-12-10T23:50:39.171Z",
+      "fetchedAt": "2026-12-12T00:12:25.781Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11021,7 +11029,7 @@
     },
     "19130": {
       "slug": "sid-meiers-civilization-vi",
-      "fetchedAt": "2026-12-10T23:50:40.812Z",
+      "fetchedAt": "2026-12-12T00:12:27.344Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11155,7 +11163,7 @@
     },
     "19164": {
       "slug": "borderlands-3",
-      "fetchedAt": "2026-12-10T23:50:42.406Z",
+      "fetchedAt": "2026-12-12T00:12:28.891Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11265,7 +11273,7 @@
     },
     "19220": {
       "slug": "snake-pass",
-      "fetchedAt": "2026-12-10T23:50:44.000Z",
+      "fetchedAt": "2026-12-12T00:12:30.455Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11303,7 +11311,7 @@
     },
     "19241": {
       "slug": "unravel-two",
-      "fetchedAt": "2026-12-10T23:50:46.993Z",
+      "fetchedAt": "2026-12-12T00:12:33.454Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11325,12 +11333,12 @@
     },
     "19300": {
       "slug": "deponia-doomsday",
-      "fetchedAt": "2026-12-10T23:50:48.502Z",
+      "fetchedAt": "2026-12-12T00:12:34.963Z",
       "data": null
     },
     "19449": {
       "slug": "dragon-ball-xenoverse-2",
-      "fetchedAt": "2026-12-10T23:50:50.100Z",
+      "fetchedAt": "2026-12-12T00:12:36.545Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11448,7 +11456,7 @@
     },
     "19520": {
       "slug": "far-lone-sails",
-      "fetchedAt": "2026-12-10T23:50:51.698Z",
+      "fetchedAt": "2026-12-12T00:12:38.108Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11486,7 +11494,7 @@
     },
     "19554": {
       "slug": "steep",
-      "fetchedAt": "2026-12-10T23:50:54.688Z",
+      "fetchedAt": "2026-12-12T00:12:41.109Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11604,7 +11612,7 @@
     },
     "19560": {
       "slug": "god-of-war--1",
-      "fetchedAt": "2026-12-10T23:50:57.681Z",
+      "fetchedAt": "2026-12-12T00:12:44.109Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11738,7 +11746,7 @@
     },
     "19561": {
       "slug": "days-gone",
-      "fetchedAt": "2026-12-10T23:50:59.280Z",
+      "fetchedAt": "2026-12-12T00:12:45.669Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11760,7 +11768,7 @@
     },
     "19562": {
       "slug": "resident-evil-7-biohazard",
-      "fetchedAt": "2026-12-10T23:51:02.297Z",
+      "fetchedAt": "2026-12-12T00:12:48.670Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11790,12 +11798,12 @@
     },
     "19635": {
       "slug": "naruto-ultimate-ninja-storm",
-      "fetchedAt": "2026-12-10T23:51:02.616Z",
+      "fetchedAt": "2026-12-12T00:12:48.792Z",
       "data": null
     },
     "19696": {
       "slug": "worms-wmd",
-      "fetchedAt": "2026-12-10T23:51:05.410Z",
+      "fetchedAt": "2026-12-12T00:12:51.739Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11833,7 +11841,7 @@
     },
     "19817": {
       "slug": "scorn",
-      "fetchedAt": "2026-12-10T23:51:07.017Z",
+      "fetchedAt": "2026-12-12T00:12:53.301Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11855,7 +11863,7 @@
     },
     "19935": {
       "slug": "wizard-of-legend",
-      "fetchedAt": "2026-12-10T23:51:08.671Z",
+      "fetchedAt": "2026-12-12T00:12:54.887Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -11957,7 +11965,7 @@
     },
     "20326": {
       "slug": "deliver-us-the-moon",
-      "fetchedAt": "2026-12-10T23:51:10.298Z",
+      "fetchedAt": "2026-12-12T00:12:56.443Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -11979,12 +11987,12 @@
     },
     "20329": {
       "slug": "figment",
-      "fetchedAt": "2026-12-10T23:51:10.434Z",
+      "fetchedAt": "2026-12-12T00:12:56.509Z",
       "data": null
     },
     "20331": {
       "slug": "for-the-king",
-      "fetchedAt": "2026-12-10T23:51:13.410Z",
+      "fetchedAt": "2026-12-12T00:12:59.514Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12030,7 +12038,7 @@
     },
     "20910": {
       "slug": "world-war-z",
-      "fetchedAt": "2026-12-10T23:51:15.016Z",
+      "fetchedAt": "2026-12-12T00:13:01.070Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -12164,12 +12172,12 @@
     },
     "20927": {
       "slug": "911-operator",
-      "fetchedAt": "2026-12-10T23:51:15.138Z",
+      "fetchedAt": "2026-12-12T00:13:01.142Z",
       "data": null
     },
     "21062": {
       "slug": "sonic-mania",
-      "fetchedAt": "2026-12-10T23:51:18.127Z",
+      "fetchedAt": "2026-12-12T00:13:04.129Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12199,7 +12207,7 @@
     },
     "21063": {
       "slug": "sonic-forces",
-      "fetchedAt": "2026-12-10T23:51:21.124Z",
+      "fetchedAt": "2026-12-12T00:13:07.140Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12221,19 +12229,27 @@
     },
     "21593": {
       "slug": "lords-of-the-fallen--2",
-      "fetchedAt": "2026-12-10T23:51:22.727Z",
+      "fetchedAt": "2026-12-12T00:13:08.736Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA07064",
         "url": "https://prosperopatches.com/PPSA07064",
-        "latestVersion": "01.116.000",
-        "latestDate": "2026-11-26",
+        "latestVersion": "01.117.000",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.117.000",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "31.2 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.116.000",
             "date": "2026-11-26",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "31.2 GB",
             "requiredFirmware": "14.23.00.00",
             "changelogPreview": null
@@ -12341,26 +12357,18 @@
             "sizeLabel": "31.2 GB",
             "requiredFirmware": "12.40.00.09",
             "changelogPreview": null
-          },
-          {
-            "version": "01.098.000",
-            "date": "2026-01-20",
-            "isLatest": false,
-            "sizeLabel": "31.2 GB",
-            "requiredFirmware": "12.40.00.09",
-            "changelogPreview": null
           }
         ]
       }
     },
     "21604": {
       "slug": "old-mans-journey",
-      "fetchedAt": "2026-12-10T23:51:22.849Z",
+      "fetchedAt": "2026-12-12T00:13:08.802Z",
       "data": null
     },
     "21623": {
       "slug": "tricky-towers",
-      "fetchedAt": "2026-12-10T23:51:25.844Z",
+      "fetchedAt": "2026-12-12T00:13:11.794Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12382,7 +12390,7 @@
     },
     "21642": {
       "slug": "totally-accurate-battle-simulator",
-      "fetchedAt": "2026-12-10T23:51:27.437Z",
+      "fetchedAt": "2026-12-12T00:13:13.374Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -12404,7 +12412,7 @@
     },
     "22739": {
       "slug": "uno--1",
-      "fetchedAt": "2026-12-10T23:51:30.427Z",
+      "fetchedAt": "2026-12-12T00:13:16.343Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -12538,7 +12546,7 @@
     },
     "22783": {
       "slug": "the-sexy-brutale",
-      "fetchedAt": "2026-12-10T23:51:32.025Z",
+      "fetchedAt": "2026-12-12T00:13:17.911Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12560,7 +12568,7 @@
     },
     "22917": {
       "slug": "gris",
-      "fetchedAt": "2026-12-10T23:51:33.611Z",
+      "fetchedAt": "2026-12-12T00:13:19.464Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -12582,7 +12590,7 @@
     },
     "23248": {
       "slug": "frostpunk",
-      "fetchedAt": "2026-12-10T23:51:35.223Z",
+      "fetchedAt": "2026-12-12T00:13:21.029Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12628,7 +12636,7 @@
     },
     "23733": {
       "slug": "tunic",
-      "fetchedAt": "2026-12-10T23:51:36.820Z",
+      "fetchedAt": "2026-12-12T00:13:22.593Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -12650,7 +12658,7 @@
     },
     "24426": {
       "slug": "forgotton-anne",
-      "fetchedAt": "2026-12-10T23:51:38.432Z",
+      "fetchedAt": "2026-12-12T00:13:24.161Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12672,7 +12680,7 @@
     },
     "24881": {
       "slug": "kingdom-new-lands",
-      "fetchedAt": "2026-12-10T23:51:41.421Z",
+      "fetchedAt": "2026-12-12T00:13:27.155Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12694,7 +12702,7 @@
     },
     "24985": {
       "slug": "golf-with-your-friends",
-      "fetchedAt": "2026-12-10T23:51:44.430Z",
+      "fetchedAt": "2026-12-12T00:13:30.171Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12828,7 +12836,7 @@
     },
     "25076": {
       "slug": "red-dead-redemption-2",
-      "fetchedAt": "2026-12-10T23:51:47.441Z",
+      "fetchedAt": "2026-12-12T00:13:33.152Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -12962,7 +12970,7 @@
     },
     "25260": {
       "slug": "dusk",
-      "fetchedAt": "2026-12-10T23:51:50.423Z",
+      "fetchedAt": "2026-12-12T00:13:36.160Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13032,7 +13040,7 @@
     },
     "25580": {
       "slug": "forager",
-      "fetchedAt": "2026-12-10T23:51:53.422Z",
+      "fetchedAt": "2026-12-12T00:13:39.154Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13070,7 +13078,7 @@
     },
     "25653": {
       "slug": "the-escapists-2",
-      "fetchedAt": "2026-12-10T23:51:56.430Z",
+      "fetchedAt": "2026-12-12T00:13:42.150Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13108,7 +13116,7 @@
     },
     "25657": {
       "slug": "destiny-2",
-      "fetchedAt": "2026-12-10T23:51:58.046Z",
+      "fetchedAt": "2026-12-12T00:13:43.711Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13242,7 +13250,7 @@
     },
     "25837": {
       "slug": "the-pedestrian",
-      "fetchedAt": "2026-12-10T23:52:01.064Z",
+      "fetchedAt": "2026-12-12T00:13:46.715Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13272,7 +13280,7 @@
     },
     "25901": {
       "slug": "my-friend-pedro",
-      "fetchedAt": "2026-12-10T23:52:02.658Z",
+      "fetchedAt": "2026-12-12T00:13:48.290Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13294,7 +13302,7 @@
     },
     "25935": {
       "slug": "the-artful-escape",
-      "fetchedAt": "2026-12-10T23:52:04.276Z",
+      "fetchedAt": "2026-12-12T00:13:49.864Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13316,7 +13324,7 @@
     },
     "26192": {
       "slug": "the-last-of-us-part-ii",
-      "fetchedAt": "2026-12-10T23:52:07.276Z",
+      "fetchedAt": "2026-12-12T00:13:52.859Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13418,7 +13426,7 @@
     },
     "26226": {
       "slug": "celeste",
-      "fetchedAt": "2026-12-10T23:52:08.861Z",
+      "fetchedAt": "2026-12-12T00:13:54.435Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13464,7 +13472,7 @@
     },
     "26381": {
       "slug": "thehunter-call-of-the-wild",
-      "fetchedAt": "2026-12-10T23:52:11.884Z",
+      "fetchedAt": "2026-12-12T00:13:57.420Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13598,7 +13606,7 @@
     },
     "26602": {
       "slug": "metaphor-refantazio",
-      "fetchedAt": "2026-12-10T23:52:13.497Z",
+      "fetchedAt": "2026-12-12T00:13:58.979Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13628,17 +13636,17 @@
     },
     "26673": {
       "slug": "omori",
-      "fetchedAt": "2026-12-10T23:52:13.583Z",
+      "fetchedAt": "2026-12-12T00:13:59.039Z",
       "data": null
     },
     "26765": {
       "slug": "octopath-traveler",
-      "fetchedAt": "2026-12-10T23:52:14.996Z",
+      "fetchedAt": "2026-12-12T00:14:00.480Z",
       "data": null
     },
     "26776": {
       "slug": "detention",
-      "fetchedAt": "2026-12-10T23:52:16.592Z",
+      "fetchedAt": "2026-12-12T00:14:02.056Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13676,7 +13684,7 @@
     },
     "26820": {
       "slug": "blasphemous",
-      "fetchedAt": "2026-12-10T23:52:19.606Z",
+      "fetchedAt": "2026-12-12T00:14:05.051Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13738,7 +13746,7 @@
     },
     "26855": {
       "slug": "dead-cells",
-      "fetchedAt": "2026-12-10T23:52:21.209Z",
+      "fetchedAt": "2026-12-12T00:14:06.656Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13768,7 +13776,7 @@
     },
     "26940": {
       "slug": "the-banner-saga-3",
-      "fetchedAt": "2026-12-10T23:52:22.802Z",
+      "fetchedAt": "2026-12-12T00:14:08.217Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13806,7 +13814,7 @@
     },
     "26951": {
       "slug": "pillars-of-eternity-ii-deadfire",
-      "fetchedAt": "2026-12-10T23:52:25.808Z",
+      "fetchedAt": "2026-12-12T00:14:11.218Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13876,7 +13884,7 @@
     },
     "26970": {
       "slug": "minit",
-      "fetchedAt": "2026-12-10T23:52:28.816Z",
+      "fetchedAt": "2026-12-12T00:14:14.210Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -13906,7 +13914,7 @@
     },
     "27011": {
       "slug": "serious-sam-4",
-      "fetchedAt": "2026-12-10T23:52:30.425Z",
+      "fetchedAt": "2026-12-12T00:14:15.754Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13928,7 +13936,7 @@
     },
     "27082": {
       "slug": "raft",
-      "fetchedAt": "2026-12-10T23:52:33.491Z",
+      "fetchedAt": "2026-12-12T00:14:18.754Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13950,7 +13958,7 @@
     },
     "27092": {
       "slug": "greedfall",
-      "fetchedAt": "2026-12-10T23:52:36.487Z",
+      "fetchedAt": "2026-12-12T00:14:21.749Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -13980,7 +13988,7 @@
     },
     "27094": {
       "slug": "stories-untold",
-      "fetchedAt": "2026-12-10T23:52:38.244Z",
+      "fetchedAt": "2026-12-12T00:14:23.294Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14002,7 +14010,7 @@
     },
     "27134": {
       "slug": "deep-rock-galactic",
-      "fetchedAt": "2026-12-10T23:52:39.849Z",
+      "fetchedAt": "2026-12-12T00:14:24.840Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14136,7 +14144,7 @@
     },
     "27304": {
       "slug": "ys-viii-lacrimosa-of-dana",
-      "fetchedAt": "2026-12-10T23:52:42.839Z",
+      "fetchedAt": "2026-12-12T00:14:27.850Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14158,7 +14166,7 @@
     },
     "27310": {
       "slug": "we-were-here",
-      "fetchedAt": "2026-12-10T23:52:45.883Z",
+      "fetchedAt": "2026-12-12T00:14:30.836Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14188,7 +14196,7 @@
     },
     "27316": {
       "slug": "a-plague-tale-innocence",
-      "fetchedAt": "2026-12-10T23:52:48.865Z",
+      "fetchedAt": "2026-12-12T00:14:33.829Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14210,7 +14218,7 @@
     },
     "27324": {
       "slug": "the-gardens-between",
-      "fetchedAt": "2026-12-10T23:52:51.868Z",
+      "fetchedAt": "2026-12-12T00:14:36.841Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14232,7 +14240,7 @@
     },
     "27367": {
       "slug": "yokus-island-express",
-      "fetchedAt": "2026-12-10T23:52:53.468Z",
+      "fetchedAt": "2026-12-12T00:14:38.396Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14262,7 +14270,7 @@
     },
     "27384": {
       "slug": "graveyard-keeper",
-      "fetchedAt": "2026-12-10T23:52:56.463Z",
+      "fetchedAt": "2026-12-12T00:14:41.387Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14316,7 +14324,7 @@
     },
     "27421": {
       "slug": "middle-earth-shadow-of-war",
-      "fetchedAt": "2026-12-10T23:52:59.476Z",
+      "fetchedAt": "2026-12-12T00:14:44.393Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14418,7 +14426,7 @@
     },
     "27433": {
       "slug": "steamworld-dig-2",
-      "fetchedAt": "2026-12-10T23:53:02.466Z",
+      "fetchedAt": "2026-12-12T00:14:47.402Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14440,7 +14448,7 @@
     },
     "27448": {
       "slug": "superhot-mind-control-delete",
-      "fetchedAt": "2026-12-10T23:53:05.458Z",
+      "fetchedAt": "2026-12-12T00:14:50.392Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14478,7 +14486,7 @@
     },
     "27717": {
       "slug": "late-shift",
-      "fetchedAt": "2026-12-10T23:53:07.069Z",
+      "fetchedAt": "2026-12-12T00:14:51.947Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14500,7 +14508,7 @@
     },
     "27729": {
       "slug": "mordhau",
-      "fetchedAt": "2026-12-10T23:53:10.051Z",
+      "fetchedAt": "2026-12-12T00:14:54.941Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14522,7 +14530,7 @@
     },
     "27744": {
       "slug": "house-flipper",
-      "fetchedAt": "2026-12-10T23:53:11.821Z",
+      "fetchedAt": "2026-12-12T00:14:56.483Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14656,7 +14664,7 @@
     },
     "27771": {
       "slug": "moonlighter",
-      "fetchedAt": "2026-12-10T23:53:14.663Z",
+      "fetchedAt": "2026-12-12T00:14:59.533Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14758,7 +14766,7 @@
     },
     "27789": {
       "slug": "pubg-battlegrounds",
-      "fetchedAt": "2026-12-10T23:53:16.286Z",
+      "fetchedAt": "2026-12-12T00:15:01.094Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -14892,7 +14900,7 @@
     },
     "27792": {
       "slug": "pc-building-simulator",
-      "fetchedAt": "2026-12-10T23:53:17.903Z",
+      "fetchedAt": "2026-12-12T00:15:02.660Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -14978,19 +14986,27 @@
     },
     "27910": {
       "slug": "everything",
-      "fetchedAt": "2026-12-10T23:53:21.086Z",
+      "fetchedAt": "2026-12-12T00:15:05.640Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
         "titleId": "CUSA05962",
         "url": "https://orbispatches.com/CUSA05962",
-        "latestVersion": "01.06",
-        "latestDate": "2017-05-02",
+        "latestVersion": "01.07",
+        "latestDate": "2026-12-10",
         "patches": [
+          {
+            "version": "01.07",
+            "date": "2026-12-10",
+            "isLatest": true,
+            "sizeLabel": "1.9GB",
+            "requiredFirmware": "14.04",
+            "changelogPreview": "Engine update, bug fixes, visual and stability improvements"
+          },
           {
             "version": "01.06",
             "date": "2017-05-02",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "1.6GB",
             "requiredFirmware": "4.55",
             "changelogPreview": "Minor bug fixes and stability improvements"
@@ -15000,7 +15016,7 @@
     },
     "28311": {
       "slug": "bendy-and-the-ink-machine",
-      "fetchedAt": "2026-12-10T23:53:23.896Z",
+      "fetchedAt": "2026-12-12T00:15:08.653Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15022,7 +15038,7 @@
     },
     "28337": {
       "slug": "13-sentinels-aegis-rim",
-      "fetchedAt": "2026-12-10T23:53:26.906Z",
+      "fetchedAt": "2026-12-12T00:15:11.644Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15052,7 +15068,7 @@
     },
     "28380": {
       "slug": "darksiders-iii",
-      "fetchedAt": "2026-12-10T23:53:29.908Z",
+      "fetchedAt": "2026-12-12T00:15:14.649Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15130,7 +15146,7 @@
     },
     "28489": {
       "slug": "ready-or-not",
-      "fetchedAt": "2026-12-10T23:53:31.525Z",
+      "fetchedAt": "2026-12-12T00:15:16.203Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -15216,7 +15232,7 @@
     },
     "28512": {
       "slug": "risk-of-rain-2",
-      "fetchedAt": "2026-12-10T23:53:34.516Z",
+      "fetchedAt": "2026-12-12T00:15:19.191Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -15270,7 +15286,7 @@
     },
     "28540": {
       "slug": "assassins-creed-origins",
-      "fetchedAt": "2026-12-10T23:53:36.126Z",
+      "fetchedAt": "2026-12-12T00:15:20.772Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15380,7 +15396,7 @@
     },
     "28552": {
       "slug": "far-cry-5",
-      "fetchedAt": "2026-12-10T23:53:39.114Z",
+      "fetchedAt": "2026-12-12T00:15:23.734Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15498,7 +15514,7 @@
     },
     "28815": {
       "slug": "lego-marvel-super-heroes-2",
-      "fetchedAt": "2026-12-10T23:53:42.127Z",
+      "fetchedAt": "2026-12-12T00:15:26.732Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15528,7 +15544,7 @@
     },
     "28856": {
       "slug": "the-crew-2",
-      "fetchedAt": "2026-12-10T23:53:45.131Z",
+      "fetchedAt": "2026-12-12T00:15:29.729Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15662,7 +15678,7 @@
     },
     "30208": {
       "slug": "dragon-age-the-veilguard",
-      "fetchedAt": "2026-12-10T23:53:46.726Z",
+      "fetchedAt": "2026-12-12T00:15:31.293Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -15692,7 +15708,7 @@
     },
     "31551": {
       "slug": "final-fantasy-xvi",
-      "fetchedAt": "2026-12-10T23:53:50.794Z",
+      "fetchedAt": "2026-12-12T00:15:34.315Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -15770,7 +15786,7 @@
     },
     "34705": {
       "slug": "iconoclasts",
-      "fetchedAt": "2026-12-10T23:53:52.408Z",
+      "fetchedAt": "2026-12-12T00:15:35.887Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -15808,7 +15824,7 @@
     },
     "34894": {
       "slug": "crossout",
-      "fetchedAt": "2026-12-10T23:53:54.008Z",
+      "fetchedAt": "2026-12-12T00:15:37.472Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -15942,7 +15958,7 @@
     },
     "35282": {
       "slug": "crosscode",
-      "fetchedAt": "2026-12-10T23:53:56.997Z",
+      "fetchedAt": "2026-12-12T00:15:40.474Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -15988,12 +16004,12 @@
     },
     "36044": {
       "slug": "finding-paradise",
-      "fetchedAt": "2026-12-10T23:53:58.537Z",
+      "fetchedAt": "2026-12-12T00:15:44.596Z",
       "data": null
     },
     "36198": {
       "slug": "children-of-morta",
-      "fetchedAt": "2026-12-10T23:54:00.160Z",
+      "fetchedAt": "2026-12-12T00:15:46.202Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16111,12 +16127,12 @@
     },
     "36543": {
       "slug": "last-day-of-june",
-      "fetchedAt": "2026-12-10T23:54:01.654Z",
+      "fetchedAt": "2026-12-12T00:15:47.672Z",
       "data": null
     },
     "36550": {
       "slug": "yakuza-like-a-dragon",
-      "fetchedAt": "2026-12-10T23:54:03.275Z",
+      "fetchedAt": "2026-12-12T00:15:49.239Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -16154,7 +16170,7 @@
     },
     "36597": {
       "slug": "cat-quest",
-      "fetchedAt": "2026-12-10T23:54:04.895Z",
+      "fetchedAt": "2026-12-12T00:15:50.825Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16176,7 +16192,7 @@
     },
     "36616": {
       "slug": "they-are-billions",
-      "fetchedAt": "2026-12-10T23:54:07.892Z",
+      "fetchedAt": "2026-12-12T00:15:53.899Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16278,7 +16294,7 @@
     },
     "36649": {
       "slug": "tropico-6",
-      "fetchedAt": "2026-12-10T23:54:09.510Z",
+      "fetchedAt": "2026-12-12T00:15:55.468Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -16412,7 +16428,7 @@
     },
     "36749": {
       "slug": "monument-valley-ii",
-      "fetchedAt": "2026-12-10T23:54:12.493Z",
+      "fetchedAt": "2026-12-12T00:15:58.456Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -16434,7 +16450,7 @@
     },
     "36766": {
       "slug": "qube-2",
-      "fetchedAt": "2026-12-10T23:54:14.085Z",
+      "fetchedAt": "2026-12-12T00:16:00.023Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16456,7 +16472,7 @@
     },
     "36911": {
       "slug": "dragon-ball-fighterz",
-      "fetchedAt": "2026-12-10T23:54:15.716Z",
+      "fetchedAt": "2026-12-12T00:16:01.603Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -16510,7 +16526,7 @@
     },
     "36926": {
       "slug": "monster-hunter-world",
-      "fetchedAt": "2026-12-10T23:54:17.324Z",
+      "fetchedAt": "2026-12-12T00:16:03.160Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16644,7 +16660,7 @@
     },
     "36929": {
       "slug": "pathfinder-kingmaker",
-      "fetchedAt": "2026-12-10T23:54:20.328Z",
+      "fetchedAt": "2026-12-12T00:16:06.163Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16714,7 +16730,7 @@
     },
     "36952": {
       "slug": "wolfenstein-ii-the-new-colossus",
-      "fetchedAt": "2026-12-10T23:54:23.317Z",
+      "fetchedAt": "2026-12-12T00:16:09.153Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16760,7 +16776,7 @@
     },
     "37016": {
       "slug": "metro-exodus",
-      "fetchedAt": "2026-12-10T23:54:24.908Z",
+      "fetchedAt": "2026-12-12T00:16:10.729Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -16790,7 +16806,7 @@
     },
     "40477": {
       "slug": "slay-the-spire",
-      "fetchedAt": "2026-12-10T23:54:26.513Z",
+      "fetchedAt": "2026-12-12T00:16:12.286Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16868,7 +16884,7 @@
     },
     "41025": {
       "slug": "somerville",
-      "fetchedAt": "2026-12-10T23:54:28.107Z",
+      "fetchedAt": "2026-12-12T00:16:13.862Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -16890,7 +16906,7 @@
     },
     "43165": {
       "slug": "my-time-at-portia",
-      "fetchedAt": "2026-12-10T23:54:29.700Z",
+      "fetchedAt": "2026-12-12T00:16:15.447Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -16952,7 +16968,7 @@
     },
     "46800": {
       "slug": "maneater",
-      "fetchedAt": "2026-12-10T23:54:31.283Z",
+      "fetchedAt": "2026-12-12T00:16:17.014Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17022,7 +17038,7 @@
     },
     "51524": {
       "slug": "the-walking-dead-the-final-season",
-      "fetchedAt": "2026-12-10T23:54:32.879Z",
+      "fetchedAt": "2026-12-12T00:16:18.556Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17044,22 +17060,22 @@
     },
     "51528": {
       "slug": "telling-lies",
-      "fetchedAt": "2026-12-10T23:54:34.379Z",
+      "fetchedAt": "2026-12-12T00:16:20.090Z",
       "data": null
     },
     "52189": {
       "slug": "grand-theft-auto-vi",
-      "fetchedAt": "2026-12-10T23:54:34.468Z",
+      "fetchedAt": "2026-12-12T00:16:20.166Z",
       "data": null
     },
     "54486": {
       "slug": "we-were-here-too",
-      "fetchedAt": "2026-12-10T23:54:35.965Z",
+      "fetchedAt": "2026-12-12T00:16:21.663Z",
       "data": null
     },
     "54789": {
       "slug": "mudrunner",
-      "fetchedAt": "2026-12-10T23:54:38.960Z",
+      "fetchedAt": "2026-12-12T00:16:24.654Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17081,7 +17097,7 @@
     },
     "54842": {
       "slug": "biomutant",
-      "fetchedAt": "2026-12-10T23:54:41.977Z",
+      "fetchedAt": "2026-12-12T00:16:27.655Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17103,7 +17119,7 @@
     },
     "55047": {
       "slug": "the-dark-pictures-anthology-man-of-medan",
-      "fetchedAt": "2026-12-10T23:54:44.972Z",
+      "fetchedAt": "2026-12-12T00:16:30.658Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17125,7 +17141,7 @@
     },
     "55080": {
       "slug": "donut-county",
-      "fetchedAt": "2026-12-10T23:54:46.612Z",
+      "fetchedAt": "2026-12-12T00:16:32.241Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17147,7 +17163,7 @@
     },
     "55163": {
       "slug": "resident-evil-village",
-      "fetchedAt": "2026-12-10T23:54:48.193Z",
+      "fetchedAt": "2026-12-12T00:16:33.806Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17281,7 +17297,7 @@
     },
     "55189": {
       "slug": "warhammer-vermintide-2",
-      "fetchedAt": "2026-12-10T23:54:49.813Z",
+      "fetchedAt": "2026-12-12T00:16:35.380Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17415,12 +17431,12 @@
     },
     "55984": {
       "slug": "blacksad-under-the-skin",
-      "fetchedAt": "2026-12-10T23:54:49.907Z",
+      "fetchedAt": "2026-12-12T00:16:35.443Z",
       "data": null
     },
     "59849": {
       "slug": "la-noire",
-      "fetchedAt": "2026-12-10T23:54:52.805Z",
+      "fetchedAt": "2026-12-12T00:16:38.384Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17450,7 +17466,7 @@
     },
     "62151": {
       "slug": "life-is-strange-2",
-      "fetchedAt": "2026-12-10T23:54:55.817Z",
+      "fetchedAt": "2026-12-12T00:16:41.389Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17536,7 +17552,7 @@
     },
     "65503": {
       "slug": "sky-children-of-the-light",
-      "fetchedAt": "2026-12-10T23:54:58.814Z",
+      "fetchedAt": "2026-12-12T00:16:44.449Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17670,7 +17686,7 @@
     },
     "65832": {
       "slug": "stick-fight-the-game",
-      "fetchedAt": "2026-12-10T23:55:01.807Z",
+      "fetchedAt": "2026-12-12T00:16:47.373Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17692,7 +17708,7 @@
     },
     "68447": {
       "slug": "superliminal",
-      "fetchedAt": "2026-12-10T23:55:03.444Z",
+      "fetchedAt": "2026-12-12T00:16:48.949Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17714,7 +17730,7 @@
     },
     "71628": {
       "slug": "the-messenger",
-      "fetchedAt": "2026-12-10T23:55:06.418Z",
+      "fetchedAt": "2026-12-12T00:16:51.968Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17736,7 +17752,7 @@
     },
     "72813": {
       "slug": "untitled-goose-game",
-      "fetchedAt": "2026-12-10T23:55:08.029Z",
+      "fetchedAt": "2026-12-12T00:16:53.542Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17766,7 +17782,7 @@
     },
     "74701": {
       "slug": "star-wars-jedi-fallen-order",
-      "fetchedAt": "2026-12-10T23:55:09.622Z",
+      "fetchedAt": "2026-12-12T00:16:55.109Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -17804,7 +17820,7 @@
     },
     "75234": {
       "slug": "guacamelee-2",
-      "fetchedAt": "2026-12-10T23:55:11.223Z",
+      "fetchedAt": "2026-12-12T00:16:56.674Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17834,7 +17850,7 @@
     },
     "75235": {
       "slug": "ghost-of-tsushima",
-      "fetchedAt": "2026-12-10T23:55:14.225Z",
+      "fetchedAt": "2026-12-12T00:16:59.699Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17968,12 +17984,12 @@
     },
     "75239": {
       "slug": "spelunky-2",
-      "fetchedAt": "2026-12-10T23:55:14.381Z",
+      "fetchedAt": "2026-12-12T00:16:59.845Z",
       "data": null
     },
     "76723": {
       "slug": "mega-man-11",
-      "fetchedAt": "2026-12-10T23:55:17.218Z",
+      "fetchedAt": "2026-12-12T00:17:02.772Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -17995,7 +18011,7 @@
     },
     "76747": {
       "slug": "atomic-heart",
-      "fetchedAt": "2026-12-10T23:55:18.828Z",
+      "fetchedAt": "2026-12-12T00:17:04.355Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18049,7 +18065,7 @@
     },
     "76882": {
       "slug": "sekiro-shadows-die-twice",
-      "fetchedAt": "2026-12-10T23:55:20.442Z",
+      "fetchedAt": "2026-12-12T00:17:05.954Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18111,7 +18127,7 @@
     },
     "78550": {
       "slug": "bad-north",
-      "fetchedAt": "2026-12-10T23:55:23.429Z",
+      "fetchedAt": "2026-12-12T00:17:08.920Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18149,7 +18165,7 @@
     },
     "79864": {
       "slug": "the-talos-principle-ii",
-      "fetchedAt": "2026-12-10T23:55:25.015Z",
+      "fetchedAt": "2026-12-12T00:17:10.506Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18203,7 +18219,7 @@
     },
     "79995": {
       "slug": "sable",
-      "fetchedAt": "2026-12-10T23:55:28.013Z",
+      "fetchedAt": "2026-12-12T00:17:13.524Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18225,7 +18241,7 @@
     },
     "82117": {
       "slug": "two-point-hospital",
-      "fetchedAt": "2026-12-10T23:55:29.624Z",
+      "fetchedAt": "2026-12-12T00:17:15.096Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18351,7 +18367,7 @@
     },
     "89354": {
       "slug": "supraland",
-      "fetchedAt": "2026-12-10T23:55:32.628Z",
+      "fetchedAt": "2026-12-12T00:17:18.137Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18389,7 +18405,7 @@
     },
     "89560": {
       "slug": "mutant-year-zero-road-to-eden",
-      "fetchedAt": "2026-12-10T23:55:35.619Z",
+      "fetchedAt": "2026-12-12T00:17:21.086Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18459,7 +18475,7 @@
     },
     "90055": {
       "slug": "carrion",
-      "fetchedAt": "2026-12-10T23:55:37.254Z",
+      "fetchedAt": "2026-12-12T00:17:22.648Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18481,7 +18497,7 @@
     },
     "90099": {
       "slug": "tom-clancys-the-division-2",
-      "fetchedAt": "2026-12-10T23:55:38.904Z",
+      "fetchedAt": "2026-12-12T00:17:24.218Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18615,7 +18631,7 @@
     },
     "90107": {
       "slug": "layers-of-fear-2",
-      "fetchedAt": "2026-12-10T23:55:41.861Z",
+      "fetchedAt": "2026-12-12T00:17:27.233Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -18645,7 +18661,7 @@
     },
     "90558": {
       "slug": "satisfactory",
-      "fetchedAt": "2026-12-10T23:55:43.491Z",
+      "fetchedAt": "2026-12-12T00:17:28.862Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18731,7 +18747,7 @@
     },
     "96437": {
       "slug": "starfield",
-      "fetchedAt": "2026-12-10T23:55:46.477Z",
+      "fetchedAt": "2026-12-12T00:17:31.805Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18793,7 +18809,7 @@
     },
     "100413": {
       "slug": "watch-dogs-legion",
-      "fetchedAt": "2026-12-10T23:55:49.473Z",
+      "fetchedAt": "2026-12-12T00:17:34.797Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -18927,7 +18943,7 @@
     },
     "101006": {
       "slug": "gran-turismo-7",
-      "fetchedAt": "2026-12-10T23:55:52.473Z",
+      "fetchedAt": "2026-12-12T00:17:37.804Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19061,7 +19077,7 @@
     },
     "101176": {
       "slug": "bloodstained-curse-of-the-moon",
-      "fetchedAt": "2026-12-10T23:55:54.108Z",
+      "fetchedAt": "2026-12-12T00:17:39.401Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -19083,7 +19099,7 @@
     },
     "101440": {
       "slug": "stalker-2-heart-of-chornobyl",
-      "fetchedAt": "2026-12-10T23:55:55.716Z",
+      "fetchedAt": "2026-12-12T00:17:40.971Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19185,7 +19201,7 @@
     },
     "101461": {
       "slug": "green-hell",
-      "fetchedAt": "2026-12-10T23:55:58.715Z",
+      "fetchedAt": "2026-12-12T00:17:43.996Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19207,7 +19223,7 @@
     },
     "102058": {
       "slug": "outriders",
-      "fetchedAt": "2026-12-10T23:56:01.712Z",
+      "fetchedAt": "2026-12-12T00:17:46.989Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19341,12 +19357,12 @@
     },
     "102420": {
       "slug": "dicey-dungeons",
-      "fetchedAt": "2026-12-10T23:56:03.220Z",
+      "fetchedAt": "2026-12-12T00:17:48.448Z",
       "data": null
     },
     "102584": {
       "slug": "dying-light-2-stay-human",
-      "fetchedAt": "2026-12-10T23:56:06.210Z",
+      "fetchedAt": "2026-12-12T00:17:51.477Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19480,7 +19496,7 @@
     },
     "103020": {
       "slug": "fallout-76",
-      "fetchedAt": "2026-12-10T23:56:09.225Z",
+      "fetchedAt": "2026-12-12T00:17:54.448Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19518,7 +19534,7 @@
     },
     "103054": {
       "slug": "assassins-creed-odyssey",
-      "fetchedAt": "2026-12-10T23:56:10.837Z",
+      "fetchedAt": "2026-12-12T00:17:56.085Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -19652,7 +19668,7 @@
     },
     "103244": {
       "slug": "signalis",
-      "fetchedAt": "2026-12-10T23:56:13.837Z",
+      "fetchedAt": "2026-12-12T00:17:59.022Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -19682,7 +19698,7 @@
     },
     "103298": {
       "slug": "doom-eternal",
-      "fetchedAt": "2026-12-10T23:56:15.426Z",
+      "fetchedAt": "2026-12-12T00:18:00.629Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19792,7 +19808,7 @@
     },
     "103301": {
       "slug": "wolfenstein-youngblood",
-      "fetchedAt": "2026-12-10T23:56:17.021Z",
+      "fetchedAt": "2026-12-12T00:18:02.199Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -19870,7 +19886,7 @@
     },
     "103320": {
       "slug": "the-forgotten-city",
-      "fetchedAt": "2026-12-10T23:56:18.608Z",
+      "fetchedAt": "2026-12-12T00:18:03.799Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19924,7 +19940,7 @@
     },
     "103330": {
       "slug": "nioh-2",
-      "fetchedAt": "2026-12-10T23:56:21.600Z",
+      "fetchedAt": "2026-12-12T00:18:06.804Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -19962,7 +19978,7 @@
     },
     "103341": {
       "slug": "overcooked-2",
-      "fetchedAt": "2026-12-10T23:56:23.218Z",
+      "fetchedAt": "2026-12-12T00:18:08.507Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20064,19 +20080,27 @@
     },
     "103380": {
       "slug": "bloons-td-6",
-      "fetchedAt": "2026-12-10T23:56:26.224Z",
+      "fetchedAt": "2026-12-12T00:18:11.401Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
         "titleId": "CUSA29953",
         "url": "https://orbispatches.com/CUSA29953",
-        "latestVersion": "01.07",
-        "latestDate": "2026-09-23",
+        "latestVersion": "01.08",
+        "latestDate": "2026-12-07",
         "patches": [
+          {
+            "version": "01.08",
+            "date": "2026-12-07",
+            "isLatest": true,
+            "sizeLabel": "1.2GB",
+            "requiredFirmware": "14.02",
+            "changelogPreview": "This huge update gets Bloons TD 6 up to version 56.3! Introducting the Skywarden, a new magic monkey, Dan D&#039;Monke,"
+          },
           {
             "version": "01.07",
             "date": "2026-09-23",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "1.2GB",
             "requiredFirmware": "13.52",
             "changelogPreview": null
@@ -20134,7 +20158,7 @@
     },
     "104967": {
       "slug": "valheim",
-      "fetchedAt": "2026-12-10T23:56:27.843Z",
+      "fetchedAt": "2026-12-12T00:18:12.985Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -20196,7 +20220,7 @@
     },
     "104971": {
       "slug": "ai-the-somnium-files",
-      "fetchedAt": "2026-12-10T23:56:29.460Z",
+      "fetchedAt": "2026-12-12T00:18:14.560Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20218,7 +20242,7 @@
     },
     "105049": {
       "slug": "remnant-from-the-ashes",
-      "fetchedAt": "2026-12-10T23:56:32.469Z",
+      "fetchedAt": "2026-12-12T00:18:17.550Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20352,7 +20376,7 @@
     },
     "105322": {
       "slug": "pummel-party",
-      "fetchedAt": "2026-12-10T23:56:35.459Z",
+      "fetchedAt": "2026-12-12T00:18:20.579Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20390,7 +20414,7 @@
     },
     "106847": {
       "slug": "coffee-talk",
-      "fetchedAt": "2026-12-10T23:56:37.064Z",
+      "fetchedAt": "2026-12-12T00:18:22.171Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -20412,7 +20436,7 @@
     },
     "106987": {
       "slug": "torchlight-iii",
-      "fetchedAt": "2026-12-10T23:56:38.669Z",
+      "fetchedAt": "2026-12-12T00:18:23.742Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20530,7 +20554,7 @@
     },
     "107215": {
       "slug": "snowrunner",
-      "fetchedAt": "2026-12-10T23:56:40.253Z",
+      "fetchedAt": "2026-12-12T00:18:25.346Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -20664,7 +20688,7 @@
     },
     "107262": {
       "slug": "streets-of-rage-4",
-      "fetchedAt": "2026-12-10T23:56:41.864Z",
+      "fetchedAt": "2026-12-12T00:18:26.910Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20742,12 +20766,12 @@
     },
     "108778": {
       "slug": "little-misfortune",
-      "fetchedAt": "2026-12-10T23:56:43.374Z",
+      "fetchedAt": "2026-12-12T00:18:28.406Z",
       "data": null
     },
     "110248": {
       "slug": "stray",
-      "fetchedAt": "2026-12-10T23:56:44.967Z",
+      "fetchedAt": "2026-12-12T00:18:29.972Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -20769,7 +20793,7 @@
     },
     "110474": {
       "slug": "minecraft-dungeons",
-      "fetchedAt": "2026-12-10T23:56:46.585Z",
+      "fetchedAt": "2026-12-12T00:18:31.530Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20903,7 +20927,7 @@
     },
     "110846": {
       "slug": "trine-4-the-nightmare-prince",
-      "fetchedAt": "2026-12-10T23:56:49.584Z",
+      "fetchedAt": "2026-12-12T00:18:34.541Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -20941,7 +20965,7 @@
     },
     "111469": {
       "slug": "among-us",
-      "fetchedAt": "2026-12-10T23:56:51.236Z",
+      "fetchedAt": "2026-12-12T00:18:36.107Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21075,12 +21099,12 @@
     },
     "111837": {
       "slug": "cloudpunk",
-      "fetchedAt": "2026-12-10T23:56:52.691Z",
+      "fetchedAt": "2026-12-12T00:18:37.607Z",
       "data": null
     },
     "111846": {
       "slug": "void-bastards",
-      "fetchedAt": "2026-12-10T23:56:54.303Z",
+      "fetchedAt": "2026-12-12T00:18:39.168Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -21102,7 +21126,7 @@
     },
     "112874": {
       "slug": "horizon-forbidden-west",
-      "fetchedAt": "2026-12-10T23:56:55.925Z",
+      "fetchedAt": "2026-12-12T00:18:40.728Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21236,7 +21260,7 @@
     },
     "112875": {
       "slug": "god-of-war-ragnarok",
-      "fetchedAt": "2026-12-10T23:56:58.925Z",
+      "fetchedAt": "2026-12-12T00:18:43.723Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21346,7 +21370,7 @@
     },
     "112916": {
       "slug": "mortal-kombat-11",
-      "fetchedAt": "2026-12-10T23:57:01.905Z",
+      "fetchedAt": "2026-12-12T00:18:46.725Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21400,7 +21424,7 @@
     },
     "113107": {
       "slug": "sayonara-wild-hearts",
-      "fetchedAt": "2026-12-10T23:57:04.905Z",
+      "fetchedAt": "2026-12-12T00:18:49.778Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21422,7 +21446,7 @@
     },
     "113108": {
       "slug": "journey-to-the-savage-planet",
-      "fetchedAt": "2026-12-10T23:57:07.900Z",
+      "fetchedAt": "2026-12-12T00:18:52.744Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21444,7 +21468,7 @@
     },
     "113111": {
       "slug": "far-cry-new-dawn",
-      "fetchedAt": "2026-12-10T23:57:09.520Z",
+      "fetchedAt": "2026-12-12T00:18:54.314Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -21498,7 +21522,7 @@
     },
     "113112": {
       "slug": "hades--1",
-      "fetchedAt": "2026-12-10T23:57:11.134Z",
+      "fetchedAt": "2026-12-12T00:18:55.867Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21544,7 +21568,7 @@
     },
     "113114": {
       "slug": "the-outer-worlds",
-      "fetchedAt": "2026-12-10T23:57:12.740Z",
+      "fetchedAt": "2026-12-12T00:18:57.429Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -21622,7 +21646,7 @@
     },
     "113115": {
       "slug": "the-last-campfire",
-      "fetchedAt": "2026-12-10T23:57:15.727Z",
+      "fetchedAt": "2026-12-12T00:19:00.446Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -21700,7 +21724,7 @@
     },
     "113598": {
       "slug": "deathloop",
-      "fetchedAt": "2026-12-10T23:57:17.309Z",
+      "fetchedAt": "2026-12-12T00:19:02.024Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21834,7 +21858,7 @@
     },
     "113866": {
       "slug": "moving-out",
-      "fetchedAt": "2026-12-10T23:57:18.919Z",
+      "fetchedAt": "2026-12-12T00:19:03.592Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -21872,7 +21896,7 @@
     },
     "114009": {
       "slug": "dragon-ball-z-kakarot",
-      "fetchedAt": "2026-12-10T23:57:20.513Z",
+      "fetchedAt": "2026-12-12T00:19:05.138Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -21910,12 +21934,12 @@
     },
     "114455": {
       "slug": "pacify",
-      "fetchedAt": "2026-12-10T23:57:20.610Z",
+      "fetchedAt": "2026-12-12T00:19:05.198Z",
       "data": null
     },
     "114795": {
       "slug": "apex-legends",
-      "fetchedAt": "2026-12-10T23:57:23.520Z",
+      "fetchedAt": "2026-12-12T00:19:08.153Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22049,7 +22073,7 @@
     },
     "115060": {
       "slug": "dragons-dogma-ii",
-      "fetchedAt": "2026-12-10T23:57:26.510Z",
+      "fetchedAt": "2026-12-12T00:19:11.146Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22183,7 +22207,7 @@
     },
     "115115": {
       "slug": "resident-evil-3",
-      "fetchedAt": "2026-12-10T23:57:29.513Z",
+      "fetchedAt": "2026-12-12T00:19:14.137Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22237,19 +22261,27 @@
     },
     "115289": {
       "slug": "hollow-knight-silksong",
-      "fetchedAt": "2026-12-10T23:57:32.504Z",
+      "fetchedAt": "2026-12-12T00:19:17.142Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA12544",
         "url": "https://prosperopatches.com/PPSA12544",
-        "latestVersion": "01.000.010",
-        "latestDate": "2026-04-02",
+        "latestVersion": "01.000.012",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.000.012",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "2.8 GB",
+            "requiredFirmware": "14.23.00.00",
+            "changelogPreview": null
+          },
           {
             "version": "01.000.010",
             "date": "2026-04-02",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "2.5 GB",
             "requiredFirmware": "13.00.00.40",
             "changelogPreview": null
@@ -22315,7 +22347,7 @@
     },
     "115425": {
       "slug": "darkest-dungeon-ii",
-      "fetchedAt": "2026-12-10T23:57:35.500Z",
+      "fetchedAt": "2026-12-12T00:19:20.148Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22353,7 +22385,7 @@
     },
     "115843": {
       "slug": "unpacking",
-      "fetchedAt": "2026-12-10T23:57:38.506Z",
+      "fetchedAt": "2026-12-12T00:19:23.150Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22375,7 +22407,7 @@
     },
     "116200": {
       "slug": "back-4-blood",
-      "fetchedAt": "2026-12-10T23:57:41.512Z",
+      "fetchedAt": "2026-12-12T00:19:26.139Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22485,7 +22517,7 @@
     },
     "116238": {
       "slug": "sniper-elite-5",
-      "fetchedAt": "2026-12-10T23:57:44.506Z",
+      "fetchedAt": "2026-12-12T00:19:29.162Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22523,7 +22555,7 @@
     },
     "116753": {
       "slug": "a-short-hike",
-      "fetchedAt": "2026-12-10T23:57:46.119Z",
+      "fetchedAt": "2026-12-12T00:19:30.719Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -22553,7 +22585,7 @@
     },
     "117170": {
       "slug": "stellar-blade",
-      "fetchedAt": "2026-12-10T23:57:47.715Z",
+      "fetchedAt": "2026-12-12T00:19:32.263Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22655,7 +22687,7 @@
     },
     "117294": {
       "slug": "throne-and-liberty",
-      "fetchedAt": "2026-12-10T23:57:50.711Z",
+      "fetchedAt": "2026-12-12T00:19:35.267Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22789,7 +22821,7 @@
     },
     "117533": {
       "slug": "river-city-girls",
-      "fetchedAt": "2026-12-10T23:57:53.702Z",
+      "fetchedAt": "2026-12-12T00:19:38.269Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22811,12 +22843,12 @@
     },
     "117731": {
       "slug": "persona-5-strikers",
-      "fetchedAt": "2026-12-10T23:57:53.833Z",
+      "fetchedAt": "2026-12-12T00:19:38.397Z",
       "data": null
     },
     "118193": {
       "slug": "toem",
-      "fetchedAt": "2026-12-10T23:57:56.710Z",
+      "fetchedAt": "2026-12-12T00:19:41.271Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -22902,7 +22934,7 @@
     },
     "118218": {
       "slug": "tom-clancys-ghost-recon-breakpoint",
-      "fetchedAt": "2026-12-10T23:57:58.339Z",
+      "fetchedAt": "2026-12-12T00:19:42.833Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -23036,7 +23068,7 @@
     },
     "119133": {
       "slug": "elden-ring",
-      "fetchedAt": "2026-12-10T23:57:59.934Z",
+      "fetchedAt": "2026-12-12T00:19:44.375Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -23170,7 +23202,7 @@
     },
     "119171": {
       "slug": "baldurs-gate-iii",
-      "fetchedAt": "2026-12-10T23:58:03.849Z",
+      "fetchedAt": "2026-12-12T00:19:47.378Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -23288,7 +23320,7 @@
     },
     "119177": {
       "slug": "call-of-duty-modern-warfare",
-      "fetchedAt": "2026-12-10T23:58:05.484Z",
+      "fetchedAt": "2026-12-12T00:19:48.931Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -23422,7 +23454,7 @@
     },
     "119244": {
       "slug": "darksiders-genesis",
-      "fetchedAt": "2026-12-10T23:58:08.458Z",
+      "fetchedAt": "2026-12-12T00:19:51.921Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -23460,7 +23492,7 @@
     },
     "119270": {
       "slug": "tales-of-arise",
-      "fetchedAt": "2026-12-10T23:58:10.099Z",
+      "fetchedAt": "2026-12-12T00:19:53.477Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -23538,7 +23570,7 @@
     },
     "119277": {
       "slug": "genshin-impact",
-      "fetchedAt": "2026-12-10T23:58:13.072Z",
+      "fetchedAt": "2026-12-12T00:19:56.473Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -23672,7 +23704,7 @@
     },
     "119298": {
       "slug": "blair-witch",
-      "fetchedAt": "2026-12-10T23:58:14.682Z",
+      "fetchedAt": "2026-12-12T00:19:58.035Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -23694,7 +23726,7 @@
     },
     "119304": {
       "slug": "spiritfarer",
-      "fetchedAt": "2026-12-10T23:58:17.714Z",
+      "fetchedAt": "2026-12-12T00:20:01.033Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -23812,7 +23844,7 @@
     },
     "119305": {
       "slug": "lego-star-wars-the-skywalker-saga",
-      "fetchedAt": "2026-12-10T23:58:19.300Z",
+      "fetchedAt": "2026-12-12T00:20:02.598Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -23914,7 +23946,7 @@
     },
     "119308": {
       "slug": "ghostwire-tokyo",
-      "fetchedAt": "2026-12-10T23:58:22.305Z",
+      "fetchedAt": "2026-12-12T00:20:05.584Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24102,7 +24134,7 @@
     },
     "121752": {
       "slug": "ghostrunner",
-      "fetchedAt": "2026-12-10T23:58:25.310Z",
+      "fetchedAt": "2026-12-12T00:20:08.606Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24156,7 +24188,7 @@
     },
     "121760": {
       "slug": "little-nightmares-ii",
-      "fetchedAt": "2026-12-10T23:58:28.305Z",
+      "fetchedAt": "2026-12-12T00:20:11.584Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24186,12 +24218,12 @@
     },
     "121947": {
       "slug": "the-suicide-of-rachel-foster",
-      "fetchedAt": "2026-12-10T23:58:29.807Z",
+      "fetchedAt": "2026-12-12T00:20:13.079Z",
       "data": null
     },
     "122120": {
       "slug": "the-dark-pictures-anthology-little-hope",
-      "fetchedAt": "2026-12-10T23:58:32.803Z",
+      "fetchedAt": "2026-12-12T00:20:16.086Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24213,7 +24245,7 @@
     },
     "122235": {
       "slug": "rogue-company",
-      "fetchedAt": "2026-12-10T23:58:35.804Z",
+      "fetchedAt": "2026-12-12T00:20:19.093Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24347,7 +24379,7 @@
     },
     "122666": {
       "slug": "teardown",
-      "fetchedAt": "2026-12-10T23:58:38.803Z",
+      "fetchedAt": "2026-12-12T00:20:22.074Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24481,7 +24513,7 @@
     },
     "124954": {
       "slug": "crusader-kings-iii",
-      "fetchedAt": "2026-12-10T23:58:41.802Z",
+      "fetchedAt": "2026-12-12T00:20:25.092Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24615,7 +24647,7 @@
     },
     "125165": {
       "slug": "diablo-iv",
-      "fetchedAt": "2026-12-10T23:58:44.805Z",
+      "fetchedAt": "2026-12-12T00:20:28.081Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24749,7 +24781,7 @@
     },
     "125166": {
       "slug": "battlefield-2042",
-      "fetchedAt": "2026-12-10T23:58:47.802Z",
+      "fetchedAt": "2026-12-12T00:20:31.079Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24883,7 +24915,7 @@
     },
     "125624": {
       "slug": "grounded",
-      "fetchedAt": "2026-12-10T23:58:50.803Z",
+      "fetchedAt": "2026-12-12T00:20:34.079Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -24913,19 +24945,27 @@
     },
     "125633": {
       "slug": "crimson-desert-enhanced--1",
-      "fetchedAt": "2026-12-10T23:58:53.809Z",
+      "fetchedAt": "2026-12-12T00:20:37.080Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA25286",
         "url": "https://prosperopatches.com/PPSA25286",
-        "latestVersion": "01.000.815",
-        "latestDate": "2026-12-10",
+        "latestVersion": "01.000.819",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.000.819",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "99.3 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.000.815",
             "date": "2026-12-10",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "99.3 GB",
             "requiredFirmware": "14.40.00.05",
             "changelogPreview": null
@@ -25033,33 +25073,41 @@
             "sizeLabel": "99.2 GB",
             "requiredFirmware": "14.20.00.07",
             "changelogPreview": null
-          },
-          {
-            "version": "01.000.568",
-            "date": "2026-09-23",
-            "isLatest": false,
-            "sizeLabel": "96.2 GB",
-            "requiredFirmware": "13.60.00.07",
-            "changelogPreview": null
           }
         ]
       }
     },
     "125642": {
       "slug": "path-of-exile-2",
-      "fetchedAt": "2026-12-10T23:58:56.802Z",
+      "fetchedAt": "2026-12-12T00:20:40.143Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA22040",
         "url": "https://prosperopatches.com/PPSA22040",
-        "latestVersion": "01.131.000",
-        "latestDate": "2026-11-18",
+        "latestVersion": "01.134.000",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.134.000",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "63.6 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
+          {
+            "version": "01.133.000",
+            "date": "2026-12-11",
+            "isLatest": false,
+            "sizeLabel": "63.4 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.131.000",
             "date": "2026-11-18",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "123 GB",
             "requiredFirmware": "14.22.00.00",
             "changelogPreview": null
@@ -25159,41 +25207,33 @@
             "sizeLabel": "119.5 GB",
             "requiredFirmware": "13.60.00.07",
             "changelogPreview": null
-          },
-          {
-            "version": "01.118.000",
-            "date": "2026-08-06",
-            "isLatest": false,
-            "sizeLabel": "119.5 GB",
-            "requiredFirmware": "13.60.00.07",
-            "changelogPreview": null
-          },
-          {
-            "version": "01.117.000",
-            "date": "2026-07-31",
-            "isLatest": false,
-            "sizeLabel": "119.5 GB",
-            "requiredFirmware": "13.42.00.00",
-            "changelogPreview": null
           }
         ]
       }
     },
     "125764": {
       "slug": "guilty-gear-strive",
-      "fetchedAt": "2026-12-10T23:58:59.809Z",
+      "fetchedAt": "2026-12-12T00:20:43.094Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA02181",
         "url": "https://prosperopatches.com/PPSA02181",
-        "latestVersion": "02.005.000",
-        "latestDate": "2026-09-24",
+        "latestVersion": "02.006.000",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "02.006.000",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "24.3 GB",
+            "requiredFirmware": "14.22.00.00",
+            "changelogPreview": null
+          },
           {
             "version": "02.005.000",
             "date": "2026-09-24",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "23.8 GB",
             "requiredFirmware": "13.60.00.07",
             "changelogPreview": null
@@ -25301,21 +25341,13 @@
             "sizeLabel": "21.5 GB",
             "requiredFirmware": "10.20.00.06",
             "changelogPreview": null
-          },
-          {
-            "version": "01.041.000",
-            "date": "2024-11-20",
-            "isLatest": false,
-            "sizeLabel": "21.5 GB",
-            "requiredFirmware": "10.20.00.06",
-            "changelogPreview": null
           }
         ]
       }
     },
     "126290": {
       "slug": "far-cry-6",
-      "fetchedAt": "2026-12-10T23:59:02.810Z",
+      "fetchedAt": "2026-12-12T00:20:46.077Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25433,7 +25465,7 @@
     },
     "126459": {
       "slug": "valorant",
-      "fetchedAt": "2026-12-10T23:59:05.812Z",
+      "fetchedAt": "2026-12-12T00:20:50.473Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25567,7 +25599,7 @@
     },
     "127044": {
       "slug": "marvels-spider-man-2",
-      "fetchedAt": "2026-12-10T23:59:08.822Z",
+      "fetchedAt": "2026-12-12T00:20:52.072Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25701,7 +25733,7 @@
     },
     "127342": {
       "slug": "hellblade-ii-senuas-saga",
-      "fetchedAt": "2026-12-10T23:59:11.812Z",
+      "fetchedAt": "2026-12-12T00:20:55.076Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25731,7 +25763,7 @@
     },
     "127743": {
       "slug": "lake",
-      "fetchedAt": "2026-12-10T23:59:14.807Z",
+      "fetchedAt": "2026-12-12T00:20:58.072Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25769,7 +25801,7 @@
     },
     "128097": {
       "slug": "turnip-boy-commits-tax-evasion",
-      "fetchedAt": "2026-12-10T23:59:16.599Z",
+      "fetchedAt": "2026-12-12T00:20:59.636Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -25799,7 +25831,7 @@
     },
     "129483": {
       "slug": "monster-train",
-      "fetchedAt": "2026-12-10T23:59:18.338Z",
+      "fetchedAt": "2026-12-12T00:21:01.187Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25821,7 +25853,7 @@
     },
     "131785": {
       "slug": "amnesia-rebirth",
-      "fetchedAt": "2026-12-10T23:59:19.955Z",
+      "fetchedAt": "2026-12-12T00:21:02.746Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -25907,7 +25939,7 @@
     },
     "131890": {
       "slug": "sea-of-stars",
-      "fetchedAt": "2026-12-10T23:59:21.555Z",
+      "fetchedAt": "2026-12-12T00:21:04.281Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -25985,7 +26017,7 @@
     },
     "132050": {
       "slug": "mortal-shell",
-      "fetchedAt": "2026-12-10T23:59:24.558Z",
+      "fetchedAt": "2026-12-12T00:21:07.296Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26047,7 +26079,7 @@
     },
     "132058": {
       "slug": "rogue-legacy-2",
-      "fetchedAt": "2026-12-10T23:59:27.545Z",
+      "fetchedAt": "2026-12-12T00:21:10.292Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26069,7 +26101,7 @@
     },
     "132516": {
       "slug": "phasmophobia",
-      "fetchedAt": "2026-12-10T23:59:30.550Z",
+      "fetchedAt": "2026-12-12T00:21:13.288Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26203,7 +26235,7 @@
     },
     "133004": {
       "slug": "assassins-creed-valhalla",
-      "fetchedAt": "2026-12-10T23:59:33.543Z",
+      "fetchedAt": "2026-12-12T00:21:16.292Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26337,7 +26369,7 @@
     },
     "133236": {
       "slug": "final-fantasy-vii-rebirth",
-      "fetchedAt": "2026-12-10T23:59:36.541Z",
+      "fetchedAt": "2026-12-12T00:21:19.285Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26415,7 +26447,7 @@
     },
     "133301": {
       "slug": "dirt-5",
-      "fetchedAt": "2026-12-10T23:59:39.543Z",
+      "fetchedAt": "2026-12-12T00:21:22.287Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26549,7 +26581,7 @@
     },
     "133302": {
       "slug": "scarlet-nexus",
-      "fetchedAt": "2026-12-10T23:59:42.685Z",
+      "fetchedAt": "2026-12-12T00:21:25.298Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26635,7 +26667,7 @@
     },
     "133306": {
       "slug": "call-of-the-sea",
-      "fetchedAt": "2026-12-10T23:59:45.532Z",
+      "fetchedAt": "2026-12-12T00:21:29.720Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26665,7 +26697,7 @@
     },
     "133307": {
       "slug": "the-ascent",
-      "fetchedAt": "2026-12-10T23:59:48.538Z",
+      "fetchedAt": "2026-12-12T00:21:35.618Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26727,7 +26759,7 @@
     },
     "133308": {
       "slug": "the-medium",
-      "fetchedAt": "2026-12-10T23:59:51.555Z",
+      "fetchedAt": "2026-12-12T00:21:37.162Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26773,7 +26805,7 @@
     },
     "133807": {
       "slug": "trackmania--2",
-      "fetchedAt": "2026-12-10T23:59:54.547Z",
+      "fetchedAt": "2026-12-12T00:21:40.163Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26811,7 +26843,7 @@
     },
     "134070": {
       "slug": "mafia-definitive-edition",
-      "fetchedAt": "2026-12-10T23:59:57.540Z",
+      "fetchedAt": "2026-12-12T00:21:43.162Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26849,7 +26881,7 @@
     },
     "134071": {
       "slug": "mafia-ii-definitive-edition",
-      "fetchedAt": "2026-12-10T23:59:59.148Z",
+      "fetchedAt": "2026-12-12T00:21:44.707Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -26879,12 +26911,12 @@
     },
     "134073": {
       "slug": "mafia-iii-definitive-edition",
-      "fetchedAt": "2026-12-10T23:59:59.238Z",
+      "fetchedAt": "2026-12-12T00:21:44.750Z",
       "data": null
     },
     "134560": {
       "slug": "metal-hellsinger",
-      "fetchedAt": "2026-12-11T00:00:02.581Z",
+      "fetchedAt": "2026-12-12T00:21:47.749Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -26906,7 +26938,7 @@
     },
     "134581": {
       "slug": "marvels-spider-man-miles-morales",
-      "fetchedAt": "2026-12-11T00:00:05.709Z",
+      "fetchedAt": "2026-12-12T00:21:50.748Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27032,7 +27064,7 @@
     },
     "134582": {
       "slug": "ratchet-and-clank-rift-apart",
-      "fetchedAt": "2026-12-11T00:00:08.259Z",
+      "fetchedAt": "2026-12-12T00:21:53.822Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27166,7 +27198,7 @@
     },
     "134584": {
       "slug": "returnal",
-      "fetchedAt": "2026-12-11T00:00:11.249Z",
+      "fetchedAt": "2026-12-12T00:21:56.744Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27260,7 +27292,7 @@
     },
     "134585": {
       "slug": "sackboy-a-big-adventure",
-      "fetchedAt": "2026-12-11T00:00:14.306Z",
+      "fetchedAt": "2026-12-12T00:21:59.746Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27394,7 +27426,7 @@
     },
     "134588": {
       "slug": "kena-bridge-of-spirits",
-      "fetchedAt": "2026-12-11T00:00:17.245Z",
+      "fetchedAt": "2026-12-12T00:22:02.758Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27528,19 +27560,27 @@
     },
     "134595": {
       "slug": "hitman-3",
-      "fetchedAt": "2026-12-11T00:00:20.251Z",
+      "fetchedAt": "2026-12-12T00:22:05.754Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
         "titleId": "PPSA01768",
         "url": "https://prosperopatches.com/PPSA01768",
-        "latestVersion": "01.044.000",
-        "latestDate": "2026-11-26",
+        "latestVersion": "01.045.000",
+        "latestDate": "2026-12-11",
         "patches": [
+          {
+            "version": "01.045.000",
+            "date": "2026-12-11",
+            "isLatest": true,
+            "sizeLabel": "79.1 GB",
+            "requiredFirmware": "14.40.00.05",
+            "changelogPreview": null
+          },
           {
             "version": "01.044.000",
             "date": "2026-11-26",
-            "isLatest": true,
+            "isLatest": false,
             "sizeLabel": "79.1 GB",
             "requiredFirmware": "14.22.00.00",
             "changelogPreview": null
@@ -27648,21 +27688,13 @@
             "sizeLabel": "75.2 GB",
             "requiredFirmware": "10.60.00.06",
             "changelogPreview": null
-          },
-          {
-            "version": "01.026.000",
-            "date": "2024-12-20",
-            "isLatest": false,
-            "sizeLabel": "73.3 GB",
-            "requiredFirmware": "10.40.00.07",
-            "changelogPreview": null
           }
         ]
       }
     },
     "134597": {
       "slug": "astros-playroom",
-      "fetchedAt": "2026-12-11T00:00:23.239Z",
+      "fetchedAt": "2026-12-12T00:22:08.748Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27764,7 +27796,7 @@
     },
     "134602": {
       "slug": "bugsnax",
-      "fetchedAt": "2026-12-11T00:00:26.281Z",
+      "fetchedAt": "2026-12-12T00:22:11.749Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27866,7 +27898,7 @@
     },
     "134606": {
       "slug": "demons-souls",
-      "fetchedAt": "2026-12-11T00:00:29.244Z",
+      "fetchedAt": "2026-12-12T00:22:14.750Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27912,7 +27944,7 @@
     },
     "134612": {
       "slug": "pragmata",
-      "fetchedAt": "2026-12-11T00:00:32.248Z",
+      "fetchedAt": "2026-12-12T00:22:17.760Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -27966,7 +27998,7 @@
     },
     "134706": {
       "slug": "star-wars-squadrons",
-      "fetchedAt": "2026-12-11T00:00:34.029Z",
+      "fetchedAt": "2026-12-12T00:22:19.330Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -28060,12 +28092,12 @@
     },
     "134799": {
       "slug": "dorfromantik",
-      "fetchedAt": "2026-12-11T00:00:34.239Z",
+      "fetchedAt": "2026-12-12T00:22:19.377Z",
       "data": null
     },
     "135243": {
       "slug": "it-takes-two",
-      "fetchedAt": "2026-12-11T00:00:37.119Z",
+      "fetchedAt": "2026-12-12T00:22:22.380Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28127,7 +28159,7 @@
     },
     "135254": {
       "slug": "crash-bandicoot-4-its-about-time",
-      "fetchedAt": "2026-12-11T00:00:40.134Z",
+      "fetchedAt": "2026-12-12T00:22:25.378Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28157,7 +28189,7 @@
     },
     "135994": {
       "slug": "avowed",
-      "fetchedAt": "2026-12-11T00:01:31.610Z",
+      "fetchedAt": "2026-12-12T00:22:28.367Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28195,7 +28227,7 @@
     },
     "135995": {
       "slug": "as-dusk-falls",
-      "fetchedAt": "2026-12-11T00:01:33.267Z",
+      "fetchedAt": "2026-12-12T00:22:31.374Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28217,7 +28249,7 @@
     },
     "135998": {
       "slug": "warhammer-40000-darktide",
-      "fetchedAt": "2026-12-11T00:01:36.611Z",
+      "fetchedAt": "2026-12-12T00:22:34.375Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28351,7 +28383,7 @@
     },
     "136604": {
       "slug": "control-ultimate-edition",
-      "fetchedAt": "2026-12-11T00:01:39.602Z",
+      "fetchedAt": "2026-12-12T00:22:37.377Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28405,7 +28437,7 @@
     },
     "136625": {
       "slug": "hogwarts-legacy",
-      "fetchedAt": "2026-12-11T00:01:42.618Z",
+      "fetchedAt": "2026-12-12T00:22:40.379Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28475,7 +28507,7 @@
     },
     "136879": {
       "slug": "black-myth-wukong",
-      "fetchedAt": "2026-12-11T00:01:45.589Z",
+      "fetchedAt": "2026-12-12T00:22:43.369Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28553,7 +28585,7 @@
     },
     "136993": {
       "slug": "gotham-knights",
-      "fetchedAt": "2026-12-11T00:01:48.573Z",
+      "fetchedAt": "2026-12-12T00:22:46.372Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28575,7 +28607,7 @@
     },
     "137001": {
       "slug": "call-of-duty-black-ops-cold-war",
-      "fetchedAt": "2026-12-11T00:01:51.599Z",
+      "fetchedAt": "2026-12-12T00:22:49.374Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28709,7 +28741,7 @@
     },
     "138590": {
       "slug": "powerwash-simulator",
-      "fetchedAt": "2026-12-11T00:01:54.591Z",
+      "fetchedAt": "2026-12-12T00:22:52.371Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28795,7 +28827,7 @@
     },
     "138858": {
       "slug": "ender-lilies-quietus-of-the-knights",
-      "fetchedAt": "2026-12-11T00:01:56.232Z",
+      "fetchedAt": "2026-12-12T00:22:53.932Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -28833,7 +28865,7 @@
     },
     "138906": {
       "slug": "the-invincible",
-      "fetchedAt": "2026-12-11T00:01:57.834Z",
+      "fetchedAt": "2026-12-12T00:22:55.477Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28855,7 +28887,7 @@
     },
     "138949": {
       "slug": "marvels-spider-man-remastered",
-      "fetchedAt": "2026-12-11T00:02:00.830Z",
+      "fetchedAt": "2026-12-12T00:22:58.475Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28965,7 +28997,7 @@
     },
     "138950": {
       "slug": "monster-hunter-rise",
-      "fetchedAt": "2026-12-11T00:02:03.845Z",
+      "fetchedAt": "2026-12-12T00:23:01.490Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -28995,7 +29027,7 @@
     },
     "139090": {
       "slug": "inscryption",
-      "fetchedAt": "2026-12-11T00:02:06.841Z",
+      "fetchedAt": "2026-12-12T00:23:04.474Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29017,7 +29049,7 @@
     },
     "140617": {
       "slug": "the-dark-pictures-anthology-house-of-ashes",
-      "fetchedAt": "2026-12-11T00:02:09.834Z",
+      "fetchedAt": "2026-12-12T00:23:07.477Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29103,7 +29135,7 @@
     },
     "141114": {
       "slug": "007-first-light",
-      "fetchedAt": "2026-12-11T00:02:12.843Z",
+      "fetchedAt": "2026-12-12T00:23:10.474Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29229,7 +29261,7 @@
     },
     "141503": {
       "slug": "forza-horizon-5",
-      "fetchedAt": "2026-12-11T00:02:15.835Z",
+      "fetchedAt": "2026-12-12T00:23:13.472Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29291,7 +29323,7 @@
     },
     "141538": {
       "slug": "the-callisto-protocol",
-      "fetchedAt": "2026-12-11T00:02:18.830Z",
+      "fetchedAt": "2026-12-12T00:23:16.473Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29353,7 +29385,7 @@
     },
     "141543": {
       "slug": "road-96",
-      "fetchedAt": "2026-12-11T00:02:21.841Z",
+      "fetchedAt": "2026-12-12T00:23:19.474Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29375,7 +29407,7 @@
     },
     "141547": {
       "slug": "evil-west",
-      "fetchedAt": "2026-12-11T00:02:24.851Z",
+      "fetchedAt": "2026-12-12T00:23:22.472Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29397,7 +29429,7 @@
     },
     "141704": {
       "slug": "venba",
-      "fetchedAt": "2026-12-11T00:02:29.528Z",
+      "fetchedAt": "2026-12-12T00:23:25.471Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29419,7 +29451,7 @@
     },
     "142415": {
       "slug": "indiana-jones-and-the-great-circle",
-      "fetchedAt": "2026-12-11T00:02:31.132Z",
+      "fetchedAt": "2026-12-12T00:23:28.471Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29521,7 +29553,7 @@
     },
     "142549": {
       "slug": "viewfinder",
-      "fetchedAt": "2026-12-11T00:02:34.131Z",
+      "fetchedAt": "2026-12-12T00:23:31.474Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29543,12 +29575,12 @@
     },
     "143610": {
       "slug": "triangle-strategy",
-      "fetchedAt": "2026-12-11T00:02:35.648Z",
+      "fetchedAt": "2026-12-12T00:23:32.978Z",
       "data": null
     },
     "143612": {
       "slug": "neon-white",
-      "fetchedAt": "2026-12-11T00:02:38.627Z",
+      "fetchedAt": "2026-12-12T00:23:38.664Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29570,7 +29602,7 @@
     },
     "144022": {
       "slug": "sifu",
-      "fetchedAt": "2026-12-11T00:02:41.627Z",
+      "fetchedAt": "2026-12-12T00:23:41.171Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29704,7 +29736,7 @@
     },
     "144072": {
       "slug": "hot-wheels-unleashed",
-      "fetchedAt": "2026-12-11T00:02:44.628Z",
+      "fetchedAt": "2026-12-12T00:23:44.159Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29838,7 +29870,7 @@
     },
     "144465": {
       "slug": "teenage-mutant-ninja-turtles-shredders-revenge",
-      "fetchedAt": "2026-12-11T00:02:47.630Z",
+      "fetchedAt": "2026-12-12T00:23:47.158Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29884,7 +29916,7 @@
     },
     "144765": {
       "slug": "life-is-strange-true-colors",
-      "fetchedAt": "2026-12-11T00:02:50.628Z",
+      "fetchedAt": "2026-12-12T00:23:50.159Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29954,7 +29986,7 @@
     },
     "145089": {
       "slug": "nobody-saves-the-world",
-      "fetchedAt": "2026-12-11T00:02:53.626Z",
+      "fetchedAt": "2026-12-12T00:23:53.159Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -29992,7 +30024,7 @@
     },
     "145099": {
       "slug": "deaths-door",
-      "fetchedAt": "2026-12-11T00:02:56.629Z",
+      "fetchedAt": "2026-12-12T00:23:56.159Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30022,7 +30054,7 @@
     },
     "145937": {
       "slug": "little-kitty-big-city",
-      "fetchedAt": "2026-12-11T00:03:01.780Z",
+      "fetchedAt": "2026-12-12T00:23:59.164Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30060,7 +30092,7 @@
     },
     "148228": {
       "slug": "v-rising",
-      "fetchedAt": "2026-12-11T00:03:03.437Z",
+      "fetchedAt": "2026-12-12T00:24:02.165Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30106,7 +30138,7 @@
     },
     "148241": {
       "slug": "lies-of-p",
-      "fetchedAt": "2026-12-11T00:03:06.437Z",
+      "fetchedAt": "2026-12-12T00:24:05.165Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30184,7 +30216,7 @@
     },
     "149657": {
       "slug": "blue-prince",
-      "fetchedAt": "2026-12-11T00:03:11.404Z",
+      "fetchedAt": "2026-12-12T00:24:08.161Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30310,7 +30342,7 @@
     },
     "150010": {
       "slug": "sonic-frontiers",
-      "fetchedAt": "2026-12-11T00:03:16.553Z",
+      "fetchedAt": "2026-12-12T00:24:11.157Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30348,7 +30380,7 @@
     },
     "151467": {
       "slug": "palia",
-      "fetchedAt": "2026-12-11T00:03:21.564Z",
+      "fetchedAt": "2026-12-12T00:24:14.172Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30482,7 +30514,7 @@
     },
     "151665": {
       "slug": "palworld",
-      "fetchedAt": "2026-12-11T00:03:23.167Z",
+      "fetchedAt": "2026-12-12T00:24:17.158Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30616,7 +30648,7 @@
     },
     "152061": {
       "slug": "tiny-tinas-wonderlands",
-      "fetchedAt": "2026-12-11T00:03:26.170Z",
+      "fetchedAt": "2026-12-12T00:24:20.159Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30710,7 +30742,7 @@
     },
     "152063": {
       "slug": "death-stranding-directors-cut",
-      "fetchedAt": "2026-12-11T00:03:29.184Z",
+      "fetchedAt": "2026-12-12T00:24:23.165Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30772,12 +30804,12 @@
     },
     "152071": {
       "slug": "planet-of-lana",
-      "fetchedAt": "2026-12-11T00:03:30.669Z",
+      "fetchedAt": "2026-12-12T00:24:24.659Z",
       "data": null
     },
     "152124": {
       "slug": "bramble-the-mountain-king",
-      "fetchedAt": "2026-12-11T00:03:33.689Z",
+      "fetchedAt": "2026-12-12T00:24:27.663Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30799,7 +30831,7 @@
     },
     "152180": {
       "slug": "a-little-to-the-left",
-      "fetchedAt": "2026-12-11T00:03:36.666Z",
+      "fetchedAt": "2026-12-12T00:24:30.658Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30845,7 +30877,7 @@
     },
     "152202": {
       "slug": "avatar-frontiers-of-pandora",
-      "fetchedAt": "2026-12-11T00:03:39.813Z",
+      "fetchedAt": "2026-12-12T00:24:33.657Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30947,7 +30979,7 @@
     },
     "152203": {
       "slug": "trek-to-yomi",
-      "fetchedAt": "2026-12-11T00:03:42.676Z",
+      "fetchedAt": "2026-12-12T00:24:36.665Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30969,7 +31001,7 @@
     },
     "152242": {
       "slug": "a-plague-tale-requiem",
-      "fetchedAt": "2026-12-11T00:03:45.669Z",
+      "fetchedAt": "2026-12-12T00:24:39.662Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -30991,7 +31023,7 @@
     },
     "152249": {
       "slug": "marvels-guardians-of-the-galaxy",
-      "fetchedAt": "2026-12-11T00:03:49.362Z",
+      "fetchedAt": "2026-12-12T00:24:42.656Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31069,7 +31101,7 @@
     },
     "152271": {
       "slug": "citizen-sleeper",
-      "fetchedAt": "2026-12-11T00:03:51.658Z",
+      "fetchedAt": "2026-12-12T00:24:45.662Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31091,7 +31123,7 @@
     },
     "154775": {
       "slug": "robocop-rogue-city",
-      "fetchedAt": "2026-12-11T00:03:54.657Z",
+      "fetchedAt": "2026-12-12T00:24:48.662Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31113,7 +31145,7 @@
     },
     "159298": {
       "slug": "yu-gi-oh-master-duel",
-      "fetchedAt": "2026-12-11T00:03:57.671Z",
+      "fetchedAt": "2026-12-12T00:24:51.659Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31247,7 +31279,7 @@
     },
     "164867": {
       "slug": "dredge",
-      "fetchedAt": "2026-12-11T00:04:00.682Z",
+      "fetchedAt": "2026-12-12T00:24:54.658Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31293,7 +31325,7 @@
     },
     "165067": {
       "slug": "call-of-duty-vanguard",
-      "fetchedAt": "2026-12-11T00:04:03.663Z",
+      "fetchedAt": "2026-12-12T00:24:57.663Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31427,7 +31459,7 @@
     },
     "165346": {
       "slug": "saints-row--1",
-      "fetchedAt": "2026-12-11T00:04:06.665Z",
+      "fetchedAt": "2026-12-12T00:25:00.658Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31457,7 +31489,7 @@
     },
     "165347": {
       "slug": "marvels-midnight-suns",
-      "fetchedAt": "2026-12-11T00:04:09.665Z",
+      "fetchedAt": "2026-12-12T00:25:03.666Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31479,7 +31511,7 @@
     },
     "165351": {
       "slug": "cult-of-the-lamb",
-      "fetchedAt": "2026-12-11T00:04:12.673Z",
+      "fetchedAt": "2026-12-12T00:25:06.657Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31573,7 +31605,7 @@
     },
     "165390": {
       "slug": "blasphemous-ii",
-      "fetchedAt": "2026-12-11T00:04:15.658Z",
+      "fetchedAt": "2026-12-12T00:25:09.663Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31611,7 +31643,7 @@
     },
     "166722": {
       "slug": "the-case-of-the-golden-idol",
-      "fetchedAt": "2026-12-11T00:04:18.674Z",
+      "fetchedAt": "2026-12-12T00:25:12.667Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
@@ -31633,7 +31665,7 @@
     },
     "166824": {
       "slug": "indika",
-      "fetchedAt": "2026-12-11T00:04:21.679Z",
+      "fetchedAt": "2026-12-12T00:25:15.654Z",
       "data": {
         "tracker": "PROSPEROPatches",
         "console": "PS5",
