@@ -1,6 +1,6 @@
 {
   "source": "psPatches",
-  "syncedAt": "2026-12-28T17:58:19.537Z",
+  "syncedAt": "2026-12-29T15:34:00.720Z",
   "entries": {
     "79": {
       "slug": "stubbs-the-zombie-in-rebel-without-a-pulse",
@@ -28135,7 +28135,7 @@
     },
     "134706": {
       "slug": "star-wars-squadrons",
-      "fetchedAt": "2026-12-27T11:54:51.923Z",
+      "fetchedAt": "2026-12-29T15:34:00.720Z",
       "data": {
         "tracker": "ORBISPatches",
         "console": "PS4",
@@ -28233,9 +28233,7 @@
             "changelogPreview": "Difficulty adjustments across all difficulty levels\n      Improved AI behavior in Story Mode and Fleet Battles vs AI"
           }
         ]
-      },
-      "lastError": "This operation was aborted",
-      "lastErrorAt": "2026-12-28T17:48:22.660Z"
+      }
     },
     "134799": {
       "slug": "dorfromantik",
